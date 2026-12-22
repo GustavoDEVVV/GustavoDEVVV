@@ -1,223 +1,63 @@
-from config import *
-from utils import save_file
-from svg_engine import svg_start, svg_end
-
+from aurora import (
+    SANS, SERIF, aurora_fill, aurora_gradient, grain, label, svg_close,
+    svg_open,
+)
+from config import DIM, GENERATED, GREEN, PROJECTS, TEXT
+from utils import escape, save_file
 
 OUTPUT = GENERATED / "projects.svg"
+W, H = 1000, 340
 
+CARD_W, CARD_H, GAP, TOP = 304, 224, 20, 84
 
 
 def build():
+    svg = svg_open(W, H, "Projetos em destaque")
+    svg += grain(W, H, seed=41, opacity=0.04)
+    svg += label(500, 52, "SELECTED WORK", size=13, spacing=6)
 
-    svg = svg_start(1000, 430)
+    total = CARD_W * len(PROJECTS) + GAP * (len(PROJECTS) - 1)
+    start_x = (W - total) / 2
 
-
-    svg += f"""
-
-<text
-
-x="500"
-
-y="50"
-
-text-anchor="middle"
-
-font-family="monospace"
-
-font-size="18"
-
-fill="{DIM}">
-
-projects.sh
-
-</text>
-
-"""
-
-
-    positions = [
-        70,
-        370,
-        670
-    ]
-
-
-    for index, (project, x) in enumerate(zip(PROJECTS, positions)):
-
-
-        delay = index * 0.3
-
-
+    for i, project in enumerate(PROJECTS):
+        x = start_x + i * (CARD_W + GAP)
+        delay = 0.15 + i * 0.15
         svg += f"""
-
-<g>
-
-
-<animateTransform
-
-attributeName="transform"
-
-type="translate"
-
-from="0 40"
-
-to="0 0"
-
-dur="1s"
-
-begin="{delay}s"
-
-fill="freeze"
-
-/>
-
-
-
-<rect
-
-x="{x}"
-
-y="100"
-
-width="260"
-
-height="240"
-
-rx="18"
-
-fill="{CARD}"
-
-stroke="{BORDER}"
-
-stroke-width="2"
-
-/>
-
-
-
-<text
-
-x="{x+130}"
-
-y="145"
-
-text-anchor="middle"
-
-font-family="monospace"
-
-font-size="20"
-
-fill="{PRIMARY}">
-
-{project["name"]}
-
-</text>
-
-
-
-<text
-
-x="{x+20}"
-
-y="185"
-
-font-family="monospace"
-
-font-size="12"
-
-fill="{TEXT}">
-
-{project["description"][:30]}
-
-</text>
-
-
-
-<text
-
-x="{x+20}"
-
-y="245"
-
-font-family="monospace"
-
-font-size="12"
-
-fill="{DIM}">
-
-{project["stack"]}
-
-</text>
-
-
-
-<circle
-
-cx="{x+25}"
-
-cy="300"
-
-r="5"
-
-fill="{GREEN}">
-
-
-<animate
-
-attributeName="opacity"
-
-values="1;.3;1"
-
-dur="2s"
-
-repeatCount="indefinite"
-
-/>
-
-
-</circle>
-
-
-
-<text
-
-x="{x+40}"
-
-y="305"
-
-font-family="monospace"
-
-font-size="12"
-
-fill="{GREEN}">
-
-{project["status"]}
-
-</text>
-
-
-
-</g>
-
-"""
-
-
-    svg += svg_end()
-
+<g class="rise" style="animation-delay:{delay}s">
+  <clipPath id="proj{i}">
+    <rect x="{x:.0f}" y="{TOP}" width="{CARD_W}" height="{CARD_H}" rx="20"/>
+  </clipPath>
+  <rect x="{x:.0f}" y="{TOP}" width="{CARD_W}" height="{CARD_H}" rx="20"
+        fill="#0b0e13"/>
+  <defs>{aurora_gradient(project['hue'])}</defs>
+  <g clip-path="url(#proj{i})">
+    <ellipse class="drift-a" cx="{x + CARD_W * 0.2:.0f}" cy="{TOP + CARD_H + 10}"
+             rx="{CARD_W * 0.75:.0f}" ry="150"
+             fill="{aurora_fill(project['hue'])}" opacity="0.8"/>
+  </g>
+  <rect x="{x:.0f}" y="{TOP}" width="{CARD_W}" height="{CARD_H}" rx="20"
+        fill="none" stroke="rgba(255,255,255,0.09)"/>
+  <text x="{x + 28:.0f}" y="{TOP + 56}" font-family="{SERIF}" font-size="27"
+        font-weight="600" fill="{TEXT}">{escape(project['name'])}</text>"""
+        for j, line in enumerate(project["description"]):
+            svg += f"""
+  <text x="{x + 28:.0f}" y="{TOP + 92 + j * 24}" font-family="{SANS}"
+        font-size="15" fill="{DIM}">{escape(line)}</text>"""
+        svg += f"""
+  <text x="{x + 28:.0f}" y="{TOP + 162}" font-family="{SANS}" font-size="13"
+        fill="{DIM}">{escape(project['stack'])}</text>
+  <circle class="pulse" cx="{x + 34:.0f}" cy="{TOP + 192}" r="5" fill="{GREEN}"/>
+  <text x="{x + 48:.0f}" y="{TOP + 197}" font-family="{SANS}" font-size="13"
+        fill="{GREEN}">{escape(project['status'])}</text>
+</g>"""
+
+    svg += svg_close(W, H)
     return svg
 
 
-
-
 def main():
-
-    save_file(
-        OUTPUT,
-        build()
-    )
-
+    save_file(OUTPUT, build())
     print("[OK] projects.svg criado")
-
 
 
 if __name__ == "__main__":

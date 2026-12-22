@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="44"
+     viewBox="0 0 136 44" role="img" aria-label="LinkedIn">
+<title>LinkedIn</title>
+<rect width="136" height="44" rx="22" fill="#0b0e13"
+      stroke="rgba(255,255,255,0.16)"/>
+
+  <text x="28" y="29" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="14" font-weight="700" fill="#f5f7fa">in</text>
+<text x="80" y="28" text-anchor="middle"
+      font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600"
+      fill="#f5f7fa">LinkedIn</text>
+</svg>

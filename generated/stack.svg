@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="264"
+     viewBox="0 0 1000 264" role="img" aria-label="Stack — React, JavaScript, Python, Java, Flask, Spring, PostgreSQL, Docker, Figma, Git">
+<title>Stack — React, JavaScript, Python, Java, Flask, Spring, PostgreSQL, Docker, Figma, Git</title>
+
+<style>
+  .rise { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .drift-a { animation: drift-a 16s ease-in-out infinite alternate; }
+  .drift-b { animation: drift-b 20s ease-in-out infinite alternate; }
+  .drift-c { animation: drift-c 24s ease-in-out infinite alternate; }
+  @keyframes drift-a {
+    from { transform: translate(0,0) scale(1); }
+    to   { transform: translate(80px,30px) scale(1.18); }
+  }
+  @keyframes drift-b {
+    from { transform: translate(0,0) scale(1.12); }
+    to   { transform: translate(-90px,20px) scale(1); }
+  }
+  @keyframes drift-c {
+    from { transform: translate(0,10px); }
+    to   { transform: translate(50px,-30px); }
+  }
+  .pulse { animation: pulse 2.2s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+  .twinkle { animation: twinkle 3.4s ease-in-out infinite; }
+  @keyframes twinkle { 0%,100% { opacity: .15; } 50% { opacity: .9; } }
+</style>
+
+<defs>
+  <radialGradient id="vignette" cx="50%" cy="42%" r="75%">
+    <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#000000" stop-opacity="0.55"/>
+  </radialGradient>
+  <clipPath id="frame">
+    <rect width="1000" height="264" rx="22"/>
+  </clipPath>
+</defs>
+<rect width="1000" height="264" rx="22" fill="#05070a"/>
+<g clip-path="url(#frame)">
+<defs>
+
+<radialGradient id="aurora-1d4ed8" cx="50%" cy="50%" r="50%">
+  <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.9"/>
+  <stop offset="55%" stop-color="#1d4ed8" stop-opacity="0.45"/>
+  <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0"/>
+</radialGradient>
+
+<radialGradient id="aurora-16a34a" cx="50%" cy="50%" r="50%">
+  <stop offset="0%" stop-color="#16a34a" stop-opacity="0.9"/>
+  <stop offset="55%" stop-color="#16a34a" stop-opacity="0.45"/>
+  <stop offset="100%" stop-color="#16a34a" stop-opacity="0"/>
+</radialGradient>
+
+<radialGradient id="aurora-0f766e" cx="50%" cy="50%" r="50%">
+  <stop offset="0%" stop-color="#0f766e" stop-opacity="0.9"/>
+  <stop offset="55%" stop-color="#0f766e" stop-opacity="0.45"/>
+  <stop offset="100%" stop-color="#0f766e" stop-opacity="0"/>
+</radialGradient>
+
+<radialGradient id="aurora-6d28d9" cx="50%" cy="50%" r="50%">
+  <stop offset="0%" stop-color="#6d28d9" stop-opacity="0.9"/>
+  <stop offset="55%" stop-color="#6d28d9" stop-opacity="0.45"/>
+  <stop offset="100%" stop-color="#6d28d9" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<ellipse class="drift-c" cx="500" cy="320" rx="460" ry="190" fill="url(#aurora-1d4ed8)" opacity="0.45"/>
+<ellipse class="drift-a" cx="500" cy="120" rx="380" ry="150" fill="url(#aurora-16a34a)" opacity="0.25"/>
+<ellipse class="drift-a" cx="90" cy="-30" rx="260" ry="140" fill="url(#aurora-0f766e)" opacity="0.42"/>
+<ellipse class="drift-b" cx="920" cy="-20" rx="260" ry="140" fill="url(#aurora-6d28d9)" opacity="0.4"/>
+<filter id="grain31">
+  <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"
+                seed="31" stitchTiles="stitch"/>
+  <feColorMatrix type="saturate" values="0"/>
+</filter>
+<rect width="1000" height="264" rx="22" clip-path="url(#frame)" filter="url(#grain31)"
+      opacity="0.04"/>
+<text class="rise" style="animation-delay:0s" x="500" y="52" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="6" fill="#9aa4b2">STACK</text>
+<g class="rise" style="animation-delay:0.15s">
+  <rect x="226" y="82" width="91" height="40"
+        rx="20" fill="rgba(255,255,255,0.05)"
+        stroke="rgba(255,255,255,0.14)"/>
+  <text x="272.0" y="107" text-anchor="middle"
+        font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f5f7fa">React</text>
+</g>
+
+<g class="rise" style="animation-delay:0.27s">
+  <rect x="330" y="82" width="135" height="40"
+        rx="20" fill="rgba(255,255,255,0.05)"
+        stroke="rgba(255,255,255,0.14)"/>
+  <text x="397.0" y="107" text-anchor="middle"
+        font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f5f7fa">JavaScript</text>
+</g>
+
+<g class="rise" style="animation-delay:0.39s">
+  <rect x="476" y="82" width="100" height="40"
+        rx="20" fill="rgba(255,255,255,0.05)"
+        stroke="rgba(255,255,255,0.14)"/>
+  <text x="526.5" y="107" text-anchor="middle"
+        font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f5f7fa">Python</text>
+</g>
+
+<g class="rise" style="animation-delay:0.51s">
+  <rect x="588" y="82" width="82" height="40"
+        rx="20" fill="rgba(255,255,255,0.05)"
+        stroke="rgba(255,255,255,0.14)"/>
+  <text x="629.5" y="107" text-anchor="middle"
+        font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f5f7fa">Java</text>
+</g>
+
+<g class="rise" style="animation-delay:0.63s">
+  <rect x="682" y="82" width="91" height="40"
+        rx="20" fill="rgba(255,255,255,0.05)"
+        stroke="rgba(255,255,255,0.14)"/>
+  <text x="728.0" y="107" text-anchor="middle"
+        font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f5f7fa">Flask</text>
+</g>
+<g class="rise" style="animation-delay:0.4s">
+  <rect x="226" y="140" width="100" height="40"
+        rx="20" fill="rgba(255,255,255,0.05)"
+        stroke="rgba(255,255,255,0.14)"/>
+  <text x="276.0" y="165" text-anchor="middle"
+        font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f5f7fa">Spring</text>
+</g>
+
+<g class="rise" style="animation-delay:0.52s">
+  <rect x="338" y="140" width="135" height="40"
+        rx="20" fill="rgba(255,255,255,0.05)"
+        stroke="rgba(255,255,255,0.14)"/>
+  <text x="405.5" y="165" text-anchor="middle"
+        font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f5f7fa">PostgreSQL</text>
+</g>
+
+<g class="rise" style="animation-delay:0.64s">
+  <rect x="485" y="140" width="100" height="40"
+        rx="20" fill="rgba(255,255,255,0.05)"
+        stroke="rgba(255,255,255,0.14)"/>
+  <text x="535.0" y="165" text-anchor="middle"
+        font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f5f7fa">Docker</text>
+</g>
+
+<g class="rise" style="animation-delay:0.76s">
+  <rect x="597" y="140" width="91" height="40"
+        rx="20" fill="rgba(255,255,255,0.05)"
+        stroke="rgba(255,255,255,0.14)"/>
+  <text x="642.5" y="165" text-anchor="middle"
+        font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f5f7fa">Figma</text>
+</g>
+
+<g class="rise" style="animation-delay:0.88s">
+  <rect x="700" y="140" width="74" height="40"
+        rx="20" fill="rgba(255,255,255,0.05)"
+        stroke="rgba(255,255,255,0.14)"/>
+  <text x="737.0" y="165" text-anchor="middle"
+        font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#f5f7fa">Git</text>
+</g>
+<text class="rise" style="animation-delay:0.9s" x="500" y="228"
+      text-anchor="middle" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13"
+      fill="#9aa4b2">CSS 38.2% · HTML 29.8% · JavaScript 17.4% · Python 8.4% · Vue 3.7% · Java 2.5%</text>
+  <rect width="1000" height="264" rx="22" fill="url(#vignette)"/>
+</g>
+<rect width="1000" height="264" rx="22" fill="none"
+      stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+</svg>

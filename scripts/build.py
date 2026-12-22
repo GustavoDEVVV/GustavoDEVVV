@@ -7,11 +7,11 @@ sys.path.append("scripts")
 from config import GENERATED
 
 
-import make_header
-import make_info_card
-import make_stack
-import make_languages
+import make_bento
+import make_hero
 import make_projects
+import make_socials
+import make_stack
 
 
 print("""
@@ -20,38 +20,19 @@ print("""
 ╚════════════════════════════╝
 """)
 
-
 print("Output:")
 print(GENERATED)
-
 print()
 
-
-print("Gerando header...")
-
-make_header.main()
-
-
-print("Gerando info card...")
-
-make_info_card.main()
-
-
-print("Gerando stack...")
-
-make_stack.main()
-
-
-print("Gerando languages...")
-
-make_languages.main()
-
-
-print("Gerando projetos...")
-
-make_projects.main()
-
+for name, module in [
+    ("hero", make_hero),
+    ("bento", make_bento),
+    ("stack", make_stack),
+    ("projetos", make_projects),
+    ("sociais", make_socials),
+]:
+    print(f"Gerando {name}...")
+    module.main()
 
 print()
-
 print("Todos os arquivos foram gerados 🚀")
