@@ -12,6 +12,7 @@ import make_hero
 import make_projects
 import make_socials
 import make_stack
+import make_trajetoria
 
 
 print("""
@@ -29,6 +30,7 @@ for name, module in [
     ("bento", make_bento),
     ("stack", make_stack),
     ("projetos", make_projects),
+    ("trajetória", make_trajetoria),
     ("sociais", make_socials),
 ]:
     print(f"Gerando {name}...")

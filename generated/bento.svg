@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300"
-     viewBox="0 0 1000 300" role="img" aria-label="Sobre — Desenvolvedor full stack com foco em front-end e UX. Crio o DevQuest, um RPG para aprender programação, e compartilho a jornada como criador de conteúdo dev.">
-<title>Sobre — Desenvolvedor full stack com foco em front-end e UX. Crio o DevQuest, um RPG para aprender programação, e compartilho a jornada como criador de conteúdo dev.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="336"
+     viewBox="0 0 1000 336" role="img" aria-label="Sobre — Desenvolvedor Full Stack Júnior — React &amp; Python. Construo aplicações web completas: da interface e UX às APIs, banco de dados e deploy.">
+<title>Sobre — Desenvolvedor Full Stack Júnior — React &amp; Python. Construo aplicações web completas: da interface e UX às APIs, banco de dados e deploy.</title>
 
 <style>
   .rise { animation: rise .8s cubic-bezier(.2,.7,.2,1) both; }
@@ -19,25 +19,28 @@
   @keyframes blink { 0%,60% { opacity: 1; } 61%,100% { opacity: 0; } }
 </style>
 
-<rect width="1000" height="300" fill="#0a0a0a"/>
+<rect width="1000" height="336" fill="#0a0a0a"/>
 <text class="rise" style="animation-delay:0s" x="64" y="58" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="3" fill="#8a8a8a">01 — SOBRE</text>
 <text class="rise" style="animation-delay:0.15s" x="64"
       y="108" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18"
-      fill="#ededed">Desenvolvedor full stack com foco em front-end e UX.</text>
+      fill="#ededed">Desenvolvedor Full Stack Júnior — React &amp; Python.</text>
 <text class="rise" style="animation-delay:0.27s" x="64"
       y="138" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18"
-      fill="#ededed">Crio o DevQuest, um RPG para aprender programação, e</text>
+      fill="#ededed">Construo aplicações web completas: da interface e UX</text>
 <text class="rise" style="animation-delay:0.39s" x="64"
       y="168" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18"
-      fill="#ededed">compartilho a jornada como criador de conteúdo dev.</text>
+      fill="#ededed">às APIs, banco de dados e deploy.</text>
 <text class="rise" style="animation-delay:0.55s" x="64"
       y="222" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13"
-      fill="#8a8a8a">— criador do DevQuest</text>
+      fill="#8a8a8a">— buscando a primeira oportunidade full stack júnior</text>
 <text class="rise" style="animation-delay:0.67s" x="64"
       y="248" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13"
-      fill="#8a8a8a">— conteúdo dev no @gusta_dev0</text>
+      fill="#8a8a8a">— criador do DevQuest e de conteúdo dev no @gusta_dev0</text>
 <text class="rise" style="animation-delay:0.79s" x="64"
       y="274" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13"
+      fill="#8a8a8a">— inglês intermediário — leitura e documentação técnica</text>
+<text class="rise" style="animation-delay:0.91s" x="64"
+      y="300" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13"
       fill="#8a8a8a">— Recife — PE</text>
 <g class="rise" style="animation-delay:0.4s">
   <circle cx="815" cy="150" r="78" fill="none" stroke="#2a2a2a"/>
@@ -54,4 +57,4 @@
   <path d="M 911 66 l 2 6 l 6 2 l -6 2 l -2 6 l -2 -6
            l -6 -2 l 6 -2 Z" fill="#ededed"/>
 </g>
-<line x1="64" y1="299" x2="936" y2="299" stroke="#262626" stroke-width="1"/></svg>
+<line x1="64" y1="335" x2="936" y2="335" stroke="#262626" stroke-width="1"/></svg>

@@ -7,7 +7,7 @@ from minimal import (
 from utils import escape, save_file
 
 OUTPUT = GENERATED / "stack.svg"
-W, H = 1000, 250
+W, H = 1000, 300
 X = 64
 
 
@@ -24,15 +24,15 @@ def languages_line():
         return ""
     text = " · ".join(f'{l["name"]} {l["percent"]}%' for l in langs)
     return f"""
-<text class="rise" style="animation-delay:0.7s" x="{X}" y="208"
+<text class="rise" style="animation-delay:0.7s" x="{X}" y="256"
       font-family="{MONO}" font-size="12" fill="{GREY}">{escape(text)}</text>"""
 
 
 def build():
     svg = svg_open(W, H, "Tecnologias — " + ", ".join(sum(STACK, [])))
     svg += label(X, 58, "02 — TECNOLOGIAS")
-    svg += pill_row_left(X, 104, STACK[0], delay=0.15)
-    svg += pill_row_left(X, 152, STACK[1], delay=0.35)
+    for i, row in enumerate(STACK):
+        svg += pill_row_left(X, 104 + i * 48, row, delay=0.15 + i * 0.18)
     svg += languages_line()
     svg += hairline(X, W - X, H - 1)
     svg += svg_close()

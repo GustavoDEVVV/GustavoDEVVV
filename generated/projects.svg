@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350"
-     viewBox="0 0 1000 350" role="img" aria-label="Projetos em destaque">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="426"
+     viewBox="0 0 1000 426" role="img" aria-label="Projetos em destaque">
 <title>Projetos em destaque</title>
 
 <style>
@@ -19,38 +19,45 @@
   @keyframes blink { 0%,60% { opacity: 1; } 61%,100% { opacity: 0; } }
 </style>
 
-<rect width="1000" height="350" fill="#0a0a0a"/>
+<rect width="1000" height="426" fill="#0a0a0a"/>
 <text class="rise" style="animation-delay:0s" x="64" y="58" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="3" fill="#8a8a8a">03 — PROJETOS</text><line x1="64" y1="92" x2="936" y2="92" stroke="#262626" stroke-width="1"/>
 <g class="rise" style="animation-delay:0.15s">
   <text x="64" y="128" font-family="Georgia, 'DejaVu Serif', 'Times New Roman', Times, serif" font-size="24"
         font-weight="600" fill="#ededed">Axis</text>
   <text x="64" y="152" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11"
         fill="#8a8a8a">React · Flask · PostgreSQL · Gemini</text>
-  <text x="380" y="128" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15"
-        fill="#8a8a8a">Plataforma financeira com IA generativa</text>
-  <circle cx="883" cy="124" r="3.5" fill="#ededed"/>
-  <text x="936" y="128" text-anchor="end" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace"
-        font-size="12" fill="#8a8a8a">Ativo</text>
+  <text x="370" y="128" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15"
+        fill="#8a8a8a">Educação financeira com IA e mercado em tempo real</text>
+  <text x="936" y="152" text-anchor="end" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace"
+        font-size="11" fill="#8a8a8a">axis-azure.vercel.app</text>
 </g><line x1="64" y1="168" x2="936" y2="168" stroke="#262626" stroke-width="1"/>
 <g class="rise" style="animation-delay:0.27s">
   <text x="64" y="204" font-family="Georgia, 'DejaVu Serif', 'Times New Roman', Times, serif" font-size="24"
         font-weight="600" fill="#ededed">CodeMorph</text>
   <text x="64" y="228" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11"
-        fill="#8a8a8a">React · Flask · AI</text>
-  <text x="380" y="204" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15"
-        fill="#8a8a8a">Converte HTML em componentes usando IA</text>
-  <circle cx="787" cy="200" r="3.5" fill="#ededed"/>
-  <text x="936" y="204" text-anchor="end" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace"
-        font-size="12" fill="#8a8a8a">Em desenvolvimento</text>
+        fill="#8a8a8a">React · Flask · IA Generativa · Lighthouse 95</text>
+  <text x="370" y="204" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15"
+        fill="#8a8a8a">Converte HTML em componentes React, Vue e Angular com IA</text>
+  <text x="936" y="228" text-anchor="end" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace"
+        font-size="11" fill="#8a8a8a">code-morph-wine.vercel.app</text>
 </g><line x1="64" y1="244" x2="936" y2="244" stroke="#262626" stroke-width="1"/>
 <g class="rise" style="animation-delay:0.39s">
   <text x="64" y="280" font-family="Georgia, 'DejaVu Serif', 'Times New Roman', Times, serif" font-size="24"
-        font-weight="600" fill="#ededed">Dashboard Java</text>
+        font-weight="600" fill="#ededed">Movimente</text>
   <text x="64" y="304" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11"
-        fill="#8a8a8a">Java · Spring · SQL</text>
-  <text x="380" y="280" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15"
-        fill="#8a8a8a">Dashboard analítico com Spring Boot</text>
-  <circle cx="853" cy="276" r="3.5" fill="#ededed"/>
-  <text x="936" y="280" text-anchor="end" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace"
-        font-size="12" fill="#8a8a8a">Concluído</text>
-</g><line x1="64" y1="320" x2="936" y2="320" stroke="#262626" stroke-width="1"/></svg>
+        fill="#8a8a8a">React · Vite · MediaPipe.js · GSAP</text>
+  <text x="370" y="280" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15"
+        fill="#8a8a8a">Jogos com detecção de movimento e gestos no navegador</text>
+  <text x="936" y="304" text-anchor="end" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace"
+        font-size="11" fill="#8a8a8a">movimente-ruddy.vercel.app</text>
+</g><line x1="64" y1="320" x2="936" y2="320" stroke="#262626" stroke-width="1"/>
+<g class="rise" style="animation-delay:0.51s">
+  <text x="64" y="356" font-family="Georgia, 'DejaVu Serif', 'Times New Roman', Times, serif" font-size="24"
+        font-weight="600" fill="#ededed">Dashboard Java</text>
+  <text x="64" y="380" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11"
+        fill="#8a8a8a">Java · Spring Boot · SQL · Docker</text>
+  <text x="370" y="356" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15"
+        fill="#8a8a8a">CRUD completo com API REST e validação no back-end</text>
+  <text x="936" y="380" text-anchor="end" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace"
+        font-size="11" fill="#8a8a8a">dash-board-java.vercel.app</text>
+</g><line x1="64" y1="396" x2="936" y2="396" stroke="#262626" stroke-width="1"/></svg>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250"
-     viewBox="0 0 1000 250" role="img" aria-label="Tecnologias — React, JavaScript, Python, Java, Flask, Spring, PostgreSQL, Docker, Figma, Git">
-<title>Tecnologias — React, JavaScript, Python, Java, Flask, Spring, PostgreSQL, Docker, Figma, Git</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300"
+     viewBox="0 0 1000 300" role="img" aria-label="Tecnologias — React, JavaScript, Python, Flask, Java, Spring Boot, PostgreSQL, SQLAlchemy, Docker, Git, Vite, GSAP, APIs REST, Figma, Vercel">
+<title>Tecnologias — React, JavaScript, Python, Flask, Java, Spring Boot, PostgreSQL, SQLAlchemy, Docker, Git, Vite, GSAP, APIs REST, Figma, Vercel</title>
 
 <style>
   .rise { animation: rise .8s cubic-bezier(.2,.7,.2,1) both; }
@@ -19,7 +19,7 @@
   @keyframes blink { 0%,60% { opacity: 1; } 61%,100% { opacity: 0; } }
 </style>
 
-<rect width="1000" height="250" fill="#0a0a0a"/>
+<rect width="1000" height="300" fill="#0a0a0a"/>
 <text class="rise" style="animation-delay:0s" x="64" y="58" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="3" fill="#8a8a8a">02 — TECNOLOGIAS</text>
 <g class="rise" style="animation-delay:0.15s">
   <rect x="64" y="87" width="76" height="34"
@@ -43,51 +43,85 @@
 </g>
 
 <g class="rise" style="animation-delay:0.39s">
-  <rect x="370" y="87" width="68" height="34"
+  <rect x="370" y="87" width="76" height="34"
         rx="17" fill="none" stroke="#333333"/>
-  <text x="404.0" y="109" text-anchor="middle"
-        font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#ededed">Java</text>
+  <text x="408.0" y="109" text-anchor="middle"
+        font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#ededed">Flask</text>
 </g>
 
 <g class="rise" style="animation-delay:0.47s">
-  <rect x="448" y="87" width="76" height="34"
+  <rect x="456" y="87" width="68" height="34"
         rx="17" fill="none" stroke="#333333"/>
-  <text x="486.0" y="109" text-anchor="middle"
-        font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#ededed">Flask</text>
+  <text x="490.0" y="109" text-anchor="middle"
+        font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#ededed">Java</text>
 </g>
-<g class="rise" style="animation-delay:0.35s">
-  <rect x="64" y="135" width="84" height="34"
+<g class="rise" style="animation-delay:0.32999999999999996s">
+  <rect x="64" y="135" width="124" height="34"
         rx="17" fill="none" stroke="#333333"/>
-  <text x="106.0" y="157" text-anchor="middle"
-        font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#ededed">Spring</text>
+  <text x="126.0" y="157" text-anchor="middle"
+        font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#ededed">Spring Boot</text>
 </g>
 
-<g class="rise" style="animation-delay:0.43s">
-  <rect x="158" y="135" width="116" height="34"
+<g class="rise" style="animation-delay:0.41s">
+  <rect x="198" y="135" width="116" height="34"
         rx="17" fill="none" stroke="#333333"/>
-  <text x="216.0" y="157" text-anchor="middle"
+  <text x="256.0" y="157" text-anchor="middle"
         font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#ededed">PostgreSQL</text>
 </g>
 
-<g class="rise" style="animation-delay:0.51s">
-  <rect x="284" y="135" width="84" height="34"
+<g class="rise" style="animation-delay:0.49s">
+  <rect x="324" y="135" width="116" height="34"
         rx="17" fill="none" stroke="#333333"/>
-  <text x="326.0" y="157" text-anchor="middle"
+  <text x="382.0" y="157" text-anchor="middle"
+        font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#ededed">SQLAlchemy</text>
+</g>
+
+<g class="rise" style="animation-delay:0.57s">
+  <rect x="450" y="135" width="84" height="34"
+        rx="17" fill="none" stroke="#333333"/>
+  <text x="492.0" y="157" text-anchor="middle"
         font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#ededed">Docker</text>
 </g>
 
-<g class="rise" style="animation-delay:0.59s">
-  <rect x="378" y="135" width="76" height="34"
+<g class="rise" style="animation-delay:0.6499999999999999s">
+  <rect x="544" y="135" width="60" height="34"
         rx="17" fill="none" stroke="#333333"/>
-  <text x="416.0" y="157" text-anchor="middle"
+  <text x="574.0" y="157" text-anchor="middle"
+        font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#ededed">Git</text>
+</g>
+<g class="rise" style="animation-delay:0.51s">
+  <rect x="64" y="183" width="68" height="34"
+        rx="17" fill="none" stroke="#333333"/>
+  <text x="98.0" y="205" text-anchor="middle"
+        font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#ededed">Vite</text>
+</g>
+
+<g class="rise" style="animation-delay:0.59s">
+  <rect x="142" y="183" width="68" height="34"
+        rx="17" fill="none" stroke="#333333"/>
+  <text x="176.0" y="205" text-anchor="middle"
+        font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#ededed">GSAP</text>
+</g>
+
+<g class="rise" style="animation-delay:0.67s">
+  <rect x="220" y="183" width="108" height="34"
+        rx="17" fill="none" stroke="#333333"/>
+  <text x="274.0" y="205" text-anchor="middle"
+        font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#ededed">APIs REST</text>
+</g>
+
+<g class="rise" style="animation-delay:0.75s">
+  <rect x="338" y="183" width="76" height="34"
+        rx="17" fill="none" stroke="#333333"/>
+  <text x="376.0" y="205" text-anchor="middle"
         font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#ededed">Figma</text>
 </g>
 
-<g class="rise" style="animation-delay:0.6699999999999999s">
-  <rect x="464" y="135" width="60" height="34"
+<g class="rise" style="animation-delay:0.8300000000000001s">
+  <rect x="424" y="183" width="84" height="34"
         rx="17" fill="none" stroke="#333333"/>
-  <text x="494.0" y="157" text-anchor="middle"
-        font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#ededed">Git</text>
+  <text x="466.0" y="205" text-anchor="middle"
+        font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#ededed">Vercel</text>
 </g>
-<text class="rise" style="animation-delay:0.7s" x="64" y="208"
-      font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8a8a">CSS 38.2% · HTML 29.8% · JavaScript 17.4% · Python 8.4% · Vue 3.7% · Java 2.5%</text><line x1="64" y1="249" x2="936" y2="249" stroke="#262626" stroke-width="1"/></svg>
+<text class="rise" style="animation-delay:0.7s" x="64" y="256"
+      font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8a8a8a">CSS 38.2% · HTML 29.8% · JavaScript 17.4% · Python 8.4% · Vue 3.7% · Java 2.5%</text><line x1="64" y1="299" x2="936" y2="299" stroke="#262626" stroke-width="1"/></svg>

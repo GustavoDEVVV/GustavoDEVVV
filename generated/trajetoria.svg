@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430"
+     viewBox="0 0 1000 430" role="img" aria-label="Trajetória — experiência e formação">
+<title>Trajetória — experiência e formação</title>
+
+<style>
+  .rise { animation: rise .8s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .pan-a { animation: pan-a 18s ease-in-out infinite alternate; }
+  .pan-b { animation: pan-b 24s ease-in-out infinite alternate; }
+  @keyframes pan-a { from { transform: translateX(-6px); }
+                     to   { transform: translateX(6px); } }
+  @keyframes pan-b { from { transform: translateX(5px); }
+                     to   { transform: translateX(-5px); } }
+  .blink { animation: blink 1.2s steps(1) infinite; }
+  @keyframes blink { 0%,60% { opacity: 1; } 61%,100% { opacity: 0; } }
+</style>
+
+<rect width="1000" height="430" fill="#0a0a0a"/>
+<text class="rise" style="animation-delay:0s" x="64" y="58" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="3" fill="#8a8a8a">04 — TRAJETÓRIA</text><line x1="64" y1="92" x2="936" y2="92" stroke="#262626" stroke-width="1"/>
+<g class="rise" style="animation-delay:0.15s">
+  <text x="64" y="126" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13"
+        fill="#8a8a8a">2025</text>
+  <text x="240" y="126" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17"
+        font-weight="600" fill="#ededed">Banco do Brasil / Embarque Digital</text>
+  <text x="240" y="150" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14"
+        fill="#8a8a8a">Pipeline de OCR em Python e NLP para documentos</text>
+</g><line x1="64" y1="164" x2="936" y2="164" stroke="#262626" stroke-width="1"/>
+<g class="rise" style="animation-delay:0.27s">
+  <text x="64" y="198" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13"
+        fill="#8a8a8a">2024</text>
+  <text x="240" y="198" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17"
+        font-weight="600" fill="#ededed">ONG Instituto Solidários</text>
+  <text x="240" y="222" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14"
+        fill="#8a8a8a">Front-end &amp; UX voluntário — site institucional em produção</text>
+</g><line x1="64" y1="236" x2="936" y2="236" stroke="#262626" stroke-width="1"/>
+<g class="rise" style="animation-delay:0.39s">
+  <text x="64" y="270" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13"
+        fill="#8a8a8a">2022 — 2025</text>
+  <text x="240" y="270" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17"
+        font-weight="600" fill="#ededed">Análise e Desenvolvimento de Sistemas</text>
+  <text x="240" y="294" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14"
+        fill="#8a8a8a">Faculdade Católica Imaculada Conceição do Recife (FICR)</text>
+</g><line x1="64" y1="308" x2="936" y2="308" stroke="#262626" stroke-width="1"/>
+<g class="rise" style="animation-delay:0.51s">
+  <text x="64" y="342" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13"
+        fill="#8a8a8a">até 2027</text>
+  <text x="240" y="342" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17"
+        font-weight="600" fill="#ededed">Design de Artefatos Digitais</text>
+  <text x="240" y="366" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14"
+        fill="#8a8a8a">Cesar School — em andamento</text>
+</g><line x1="64" y1="380" x2="936" y2="380" stroke="#262626" stroke-width="1"/>
+<text class="rise" style="animation-delay:0.7s" x="64" y="414"
+      font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#8a8a8a">Certificações: ReactJS e Python (Rocketseat) · UI/UX &amp; Figma (Tera) · Java e Cloud (Accenture e DIO)</text>
+</svg>

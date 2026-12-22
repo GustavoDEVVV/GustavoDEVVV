@@ -27,16 +27,47 @@ HERO_PILLS = ["Full Stack", "Criador de conteúdo dev"]
 # ======================
 
 ABOUT_LINES = [
-    "Desenvolvedor full stack com foco em front-end e UX.",
-    "Crio o DevQuest, um RPG para aprender programação, e",
-    "compartilho a jornada como criador de conteúdo dev.",
+    "Desenvolvedor Full Stack Júnior — React & Python.",
+    "Construo aplicações web completas: da interface e UX",
+    "às APIs, banco de dados e deploy.",
 ]
 
 ABOUT_POINTS = [
-    "criador do DevQuest",
-    "conteúdo dev no @gusta_dev0",
+    "buscando a primeira oportunidade full stack júnior",
+    "criador do DevQuest e de conteúdo dev no @gusta_dev0",
+    "inglês intermediário — leitura e documentação técnica",
     "Recife — PE",
 ]
+
+
+# ======================
+# TRAJETÓRIA (currículo)
+# ======================
+
+TRAJETORIA = [
+    {
+        "periodo": "2025",
+        "titulo": "Banco do Brasil / Embarque Digital",
+        "descricao": "Pipeline de OCR em Python e NLP para documentos",
+    },
+    {
+        "periodo": "2024",
+        "titulo": "ONG Instituto Solidários",
+        "descricao": "Front-end & UX voluntário — site institucional em produção",
+    },
+    {
+        "periodo": "2022 — 2025",
+        "titulo": "Análise e Desenvolvimento de Sistemas",
+        "descricao": "Faculdade Católica Imaculada Conceição do Recife (FICR)",
+    },
+    {
+        "periodo": "até 2027",
+        "titulo": "Design de Artefatos Digitais",
+        "descricao": "Cesar School — em andamento",
+    },
+]
+
+CERTIFICACOES = "Certificações: ReactJS e Python (Rocketseat) · UI/UX & Figma (Tera) · Java e Cloud (Accenture e DIO)"
 
 
 # ======================
@@ -66,8 +97,9 @@ AURORA = ["#0f766e", "#16a34a", "#6d28d9", "#991b1b", "#1d4ed8"]
 # ======================
 
 STACK = [
-    ["React", "JavaScript", "Python", "Java", "Flask"],
-    ["Spring", "PostgreSQL", "Docker", "Figma", "Git"],
+    ["React", "JavaScript", "Python", "Flask", "Java"],
+    ["Spring Boot", "PostgreSQL", "SQLAlchemy", "Docker", "Git"],
+    ["Vite", "GSAP", "APIs REST", "Figma", "Vercel"],
 ]
 
 LANGUAGES = []
@@ -80,24 +112,27 @@ LANGUAGES = []
 PROJECTS = [
     {
         "name": "Axis",
-        "description": ["Plataforma financeira", "com IA generativa"],
+        "description": ["Educação financeira com IA e mercado em tempo real"],
         "stack": "React · Flask · PostgreSQL · Gemini",
-        "status": "Ativo",
-        "hue": "#0f766e",
+        "link": "axis-azure.vercel.app",
     },
     {
         "name": "CodeMorph",
-        "description": ["Converte HTML em", "componentes usando IA"],
-        "stack": "React · Flask · AI",
-        "status": "Em desenvolvimento",
-        "hue": "#6d28d9",
+        "description": ["Converte HTML em componentes React, Vue e Angular com IA"],
+        "stack": "React · Flask · IA Generativa · Lighthouse 95",
+        "link": "code-morph-wine.vercel.app",
+    },
+    {
+        "name": "Movimente",
+        "description": ["Jogos com detecção de movimento e gestos no navegador"],
+        "stack": "React · Vite · MediaPipe.js · GSAP",
+        "link": "movimente-ruddy.vercel.app",
     },
     {
         "name": "Dashboard Java",
-        "description": ["Dashboard analítico", "com Spring Boot"],
-        "stack": "Java · Spring · SQL",
-        "status": "Concluído",
-        "hue": "#991b1b",
+        "description": ["CRUD completo com API REST e validação no back-end"],
+        "stack": "Java · Spring Boot · SQL · Docker",
+        "link": "dash-board-java.vercel.app",
     },
 ]
 

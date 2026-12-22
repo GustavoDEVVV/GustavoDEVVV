@@ -5,7 +5,7 @@ from minimal import (
 from utils import escape, save_file
 
 OUTPUT = GENERATED / "bento.svg"
-W, H = 1000, 300
+W, H = 1000, 336
 X = 64
 
 

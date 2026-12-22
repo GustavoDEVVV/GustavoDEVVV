@@ -10,10 +10,12 @@
 <a href="https://devquest-nine-chi.vercel.app/"><img src="./generated/social-devquest.svg" width="142" height="44" alt="DevQuest"/></a>
 <a href="mailto:gustavodomingues009@gmail.com"><img src="./generated/social-email.svg" width="108" height="44" alt="Email"/></a>
 
-<img src="./generated/bento.svg" width="100%" alt="Sobre: desenvolvedor full stack com foco em front-end e UX, criador do DevQuest e de conteúdo dev no @gusta_dev0"/>
+<img src="./generated/bento.svg" width="100%" alt="Sobre: desenvolvedor Full Stack Júnior, React e Python, buscando a primeira oportunidade"/>
 
-<img src="./generated/stack.svg" width="100%" alt="Tecnologias: React, JavaScript, Python, Java, Flask, Spring, PostgreSQL, Docker, Figma e Git"/>
+<img src="./generated/stack.svg" width="100%" alt="Tecnologias: React, JavaScript, Python, Flask, Java, Spring Boot, PostgreSQL, SQLAlchemy, Docker, Git, Vite, GSAP, APIs REST, Figma e Vercel"/>
 
-<img src="./generated/projects.svg" width="100%" alt="Projetos em destaque: Axis, CodeMorph e Dashboard Java"/>
+<img src="./generated/projects.svg" width="100%" alt="Projetos: Axis, CodeMorph, Movimente e Dashboard Java"/>
+
+<img src="./generated/trajetoria.svg" width="100%" alt="Trajetória: Banco do Brasil e Embarque Digital, ONG Instituto Solidários, ADS na FICR e Design de Artefatos Digitais na Cesar School"/>
 
 </div>

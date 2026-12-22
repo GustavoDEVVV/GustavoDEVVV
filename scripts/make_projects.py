@@ -5,7 +5,7 @@ from minimal import (
 from utils import escape, save_file
 
 OUTPUT = GENERATED / "projects.svg"
-W, H = 1000, 350
+W, H = 1000, 426
 X = 64
 ROW_H = 76
 FIRST_LINE = 92
@@ -27,11 +27,10 @@ def build():
         font-weight="600" fill="{TEXT}">{escape(project['name'])}</text>
   <text x="{X}" y="{base + 24}" font-family="{MONO}" font-size="11"
         fill="{GREY}">{escape(project['stack'])}</text>
-  <text x="380" y="{base}" font-family="{SANS}" font-size="15"
+  <text x="370" y="{base}" font-family="{SANS}" font-size="15"
         fill="{GREY}">{escape(description)}</text>
-  <circle cx="{W - X - len(project['status']) * 7.4 - 16:.0f}" cy="{base - 4}" r="3.5" fill="{TEXT}"/>
-  <text x="{W - X}" y="{base}" text-anchor="end" font-family="{MONO}"
-        font-size="12" fill="{GREY}">{escape(project['status'])}</text>
+  <text x="{W - X}" y="{base + 24}" text-anchor="end" font-family="{MONO}"
+        font-size="11" fill="{GREY}">{escape(project['link'])}</text>
 </g>"""
 
     svg += hairline(X, W - X, FIRST_LINE + len(PROJECTS) * ROW_H)
