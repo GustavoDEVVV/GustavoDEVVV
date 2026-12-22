@@ -27,14 +27,14 @@ HERO_PILLS = ["Full Stack", "Criador de conteúdo dev"]
 # ======================
 
 ABOUT_LINES = [
-    "Desenvolvedor Full Stack Júnior — React & Python.",
-    "Construo aplicações web completas: da interface e UX",
-    "às APIs, banco de dados e deploy.",
+    "Sou desenvolvedor Full Stack Júnior, com experiência prática na construção de aplicações web completas",
+    "atuando desde a interface e experiência do usuário até APIs, regras de negócio, banco de dados e deploy."
+    " No dia a dia trabalho com React, JavaScript, Python e Flask, usando APIs REST, integrando front e back e conectando serviços externos. Também tenho experiência com Java e Spring Boot, PostgreSQL, SQLAlchemy, Docker e deploy em Vercel e Render."
 ]
 
 ABOUT_POINTS = [
-    "buscando a primeira oportunidade full stack júnior",
-    "criador do DevQuest e de conteúdo dev no @gusta_dev0",
+    "buscando a primeira oportunidade na área tech",
+    "criador de conteúdo dev no @gusta_dev0",
     "inglês intermediário — leitura e documentação técnica",
     "Recife — PE",
 ]
@@ -46,16 +46,6 @@ ABOUT_POINTS = [
 
 TRAJETORIA = [
     {
-        "periodo": "2025",
-        "titulo": "Banco do Brasil / Embarque Digital",
-        "descricao": "Pipeline de OCR em Python e NLP para documentos",
-    },
-    {
-        "periodo": "2024",
-        "titulo": "ONG Instituto Solidários",
-        "descricao": "Front-end & UX voluntário — site institucional em produção",
-    },
-    {
         "periodo": "2022 — 2025",
         "titulo": "Análise e Desenvolvimento de Sistemas",
         "descricao": "Faculdade Católica Imaculada Conceição do Recife (FICR)",
@@ -66,9 +56,6 @@ TRAJETORIA = [
         "descricao": "Cesar School — em andamento",
     },
 ]
-
-CERTIFICACOES = "Certificações: ReactJS e Python (Rocketseat) · UI/UX & Figma (Tera) · Java e Cloud (Accenture e DIO)"
-
 
 # ======================
 # CORES (aurora)
