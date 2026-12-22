@@ -1,19 +1,21 @@
-from config import CERTIFICACOES, GENERATED, TRAJETORIA
+from config import GENERATED, TRAJETORIA
 from minimal import (
     GREY, MONO, SANS, TEXT, hairline, label, svg_close, svg_open,
 )
 from utils import escape, save_file
 
 OUTPUT = GENERATED / "trajetoria.svg"
-W, H = 1000, 430
+W = 1000
 X = 64
 ROW_H = 72
 FIRST_LINE = 92
 
 
 def build():
-    svg = svg_open(W, H, "Trajetória — experiência e formação")
-    svg += label(X, 58, "04 — TRAJETÓRIA")
+    height = FIRST_LINE + len(TRAJETORIA) * ROW_H + 28
+    svg = svg_open(W, height, "Formação — " + ", ".join(
+        item["titulo"] for item in TRAJETORIA))
+    svg += label(X, 58, "04 — FORMAÇÃO")
 
     for i, item in enumerate(TRAJETORIA):
         top = FIRST_LINE + i * ROW_H
@@ -30,12 +32,7 @@ def build():
         fill="{GREY}">{escape(item['descricao'])}</text>
 </g>"""
 
-    bottom = FIRST_LINE + len(TRAJETORIA) * ROW_H
-    svg += hairline(X, W - X, bottom)
-    svg += f"""
-<text class="rise" style="animation-delay:0.7s" x="{X}" y="{bottom + 34}"
-      font-family="{MONO}" font-size="11.5" fill="{GREY}">{escape(CERTIFICACOES)}</text>
-"""
+    svg += hairline(X, W - X, FIRST_LINE + len(TRAJETORIA) * ROW_H)
     svg += svg_close()
     return svg
 

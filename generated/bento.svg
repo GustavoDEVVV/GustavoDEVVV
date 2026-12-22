@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="336"
-     viewBox="0 0 1000 336" role="img" aria-label="Sobre — Desenvolvedor Full Stack Júnior — React &amp; Python. Construo aplicações web completas: da interface e UX às APIs, banco de dados e deploy.">
-<title>Sobre — Desenvolvedor Full Stack Júnior — React &amp; Python. Construo aplicações web completas: da interface e UX às APIs, banco de dados e deploy.</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="482"
+     viewBox="0 0 1000 482" role="img" aria-label="Sobre — Sou desenvolvedor Full Stack Júnior, com experiência prática na construção de aplicações web completas — da interface e UX até APIs, regras de negócio, banco de dados e deploy. No dia a dia trabalho com React, JavaScript, Python e Flask, usando APIs REST e integrando serviços externos. Também tenho experiência com Java e Spring Boot, PostgreSQL, SQLAlchemy, Docker e deploy em Vercel e Render.">
+<title>Sobre — Sou desenvolvedor Full Stack Júnior, com experiência prática na construção de aplicações web completas — da interface e UX até APIs, regras de negócio, banco de dados e deploy. No dia a dia trabalho com React, JavaScript, Python e Flask, usando APIs REST e integrando serviços externos. Também tenho experiência com Java e Spring Boot, PostgreSQL, SQLAlchemy, Docker e deploy em Vercel e Render.</title>
 
 <style>
   .rise { animation: rise .8s cubic-bezier(.2,.7,.2,1) both; }
@@ -19,42 +19,57 @@
   @keyframes blink { 0%,60% { opacity: 1; } 61%,100% { opacity: 0; } }
 </style>
 
-<rect width="1000" height="336" fill="#0a0a0a"/>
+<rect width="1000" height="482" fill="#0a0a0a"/>
 <text class="rise" style="animation-delay:0s" x="64" y="58" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="3" fill="#8a8a8a">01 — SOBRE</text>
 <text class="rise" style="animation-delay:0.15s" x="64"
-      y="108" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18"
-      fill="#ededed">Desenvolvedor Full Stack Júnior — React &amp; Python.</text>
-<text class="rise" style="animation-delay:0.27s" x="64"
-      y="138" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18"
-      fill="#ededed">Construo aplicações web completas: da interface e UX</text>
+      y="102" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17"
+      fill="#ededed">Sou desenvolvedor Full Stack Júnior, com experiência</text>
+<text class="rise" style="animation-delay:0.22999999999999998s" x="64"
+      y="129" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17"
+      fill="#ededed">prática na construção de aplicações web completas —</text>
+<text class="rise" style="animation-delay:0.31s" x="64"
+      y="156" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17"
+      fill="#ededed">da interface e UX até APIs, regras de negócio, banco</text>
 <text class="rise" style="animation-delay:0.39s" x="64"
-      y="168" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18"
-      fill="#ededed">às APIs, banco de dados e deploy.</text>
+      y="183" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17"
+      fill="#ededed">de dados e deploy. No dia a dia trabalho com React,</text>
+<text class="rise" style="animation-delay:0.47s" x="64"
+      y="210" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17"
+      fill="#ededed">JavaScript, Python e Flask, usando APIs REST e</text>
 <text class="rise" style="animation-delay:0.55s" x="64"
-      y="222" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13"
-      fill="#8a8a8a">— buscando a primeira oportunidade full stack júnior</text>
-<text class="rise" style="animation-delay:0.67s" x="64"
-      y="248" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13"
-      fill="#8a8a8a">— criador do DevQuest e de conteúdo dev no @gusta_dev0</text>
-<text class="rise" style="animation-delay:0.79s" x="64"
-      y="274" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13"
+      y="237" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17"
+      fill="#ededed">integrando serviços externos. Também tenho experiência</text>
+<text class="rise" style="animation-delay:0.63s" x="64"
+      y="264" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17"
+      fill="#ededed">com Java e Spring Boot, PostgreSQL, SQLAlchemy,</text>
+<text class="rise" style="animation-delay:0.7100000000000001s" x="64"
+      y="291" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17"
+      fill="#ededed">Docker e deploy em Vercel e Render.</text>
+<text class="rise" style="animation-delay:0.6s" x="64"
+      y="352" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13"
+      fill="#8a8a8a">— buscando a primeira oportunidade na área tech</text>
+<text class="rise" style="animation-delay:0.7s" x="64"
+      y="378" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13"
+      fill="#8a8a8a">— criador de conteúdo dev no @gusta_dev0</text>
+<text class="rise" style="animation-delay:0.8s" x="64"
+      y="404" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13"
       fill="#8a8a8a">— inglês intermediário — leitura e documentação técnica</text>
-<text class="rise" style="animation-delay:0.91s" x="64"
-      y="300" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13"
+<text class="rise" style="animation-delay:0.9s" x="64"
+      y="430" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13"
       fill="#8a8a8a">— Recife — PE</text>
 <g class="rise" style="animation-delay:0.4s">
-  <circle cx="815" cy="150" r="78" fill="none" stroke="#2a2a2a"/>
-  <circle cx="815" cy="150" r="46" fill="none" stroke="#2a2a2a"/>
-  <circle cx="815" cy="150" r="4" fill="#ededed"/>
+  <circle cx="815" cy="241" r="78" fill="none" stroke="#2a2a2a"/>
+  <circle cx="815" cy="241" r="46" fill="none" stroke="#2a2a2a"/>
+  <circle cx="815" cy="241" r="4" fill="#ededed"/>
   <circle r="3.5" fill="#ededed">
     <animateMotion dur="16s" repeatCount="indefinite"
-      path="M 737,150 a 78,78 0 1,0 156,0 a 78,78 0 1,0 -156,0"/>
+      path="M 737,241 a 78,78 0 1,0 156,0 a 78,78 0 1,0 -156,0"/>
   </circle>
   <circle r="2.5" fill="#8a8a8a">
     <animateMotion dur="10s" repeatCount="indefinite"
-      path="M 861,150 a 46,46 0 1,1 -92,0 a 46,46 0 1,1 92,0"/>
+      path="M 861,241 a 46,46 0 1,1 -92,0 a 46,46 0 1,1 92,0"/>
   </circle>
-  <path d="M 911 66 l 2 6 l 6 2 l -6 2 l -2 6 l -2 -6
+  <path d="M 911 157 l 2 6 l 6 2 l -6 2 l -2 6 l -2 -6
            l -6 -2 l 6 -2 Z" fill="#ededed"/>
 </g>
-<line x1="64" y1="335" x2="936" y2="335" stroke="#262626" stroke-width="1"/></svg>
+<line x1="64" y1="481" x2="936" y2="481" stroke="#262626" stroke-width="1"/></svg>

@@ -27,9 +27,14 @@ HERO_PILLS = ["Full Stack", "Criador de conteúdo dev"]
 # ======================
 
 ABOUT_LINES = [
-    "Sou desenvolvedor Full Stack Júnior, com experiência prática na construção de aplicações web completas",
-    "atuando desde a interface e experiência do usuário até APIs, regras de negócio, banco de dados e deploy."
-    " No dia a dia trabalho com React, JavaScript, Python e Flask, usando APIs REST, integrando front e back e conectando serviços externos. Também tenho experiência com Java e Spring Boot, PostgreSQL, SQLAlchemy, Docker e deploy em Vercel e Render."
+    "Sou desenvolvedor Full Stack Júnior, com experiência",
+    "prática na construção de aplicações web completas —",
+    "da interface e UX até APIs, regras de negócio, banco",
+    "de dados e deploy. No dia a dia trabalho com React,",
+    "JavaScript, Python e Flask, usando APIs REST e",
+    "integrando serviços externos. Também tenho experiência",
+    "com Java e Spring Boot, PostgreSQL, SQLAlchemy,",
+    "Docker e deploy em Vercel e Render.",
 ]
 
 ABOUT_POINTS = [
@@ -56,6 +61,7 @@ TRAJETORIA = [
         "descricao": "Cesar School — em andamento",
     },
 ]
+
 
 # ======================
 # CORES (aurora)
@@ -132,6 +138,5 @@ SOCIALS = [
     {"id": "linkedin", "label": "LinkedIn", "width": 136},
     {"id": "instagram", "label": "Instagram", "width": 148},
     {"id": "portfolio", "label": "Portfólio", "width": 140},
-    {"id": "devquest", "label": "DevQuest", "width": 142},
     {"id": "email", "label": "Email", "width": 108},
 ]
