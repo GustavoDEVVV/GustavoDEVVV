@@ -1,150 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340"
-     viewBox="0 0 1000 340" role="img" aria-label="Projetos em destaque">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350"
+     viewBox="0 0 1000 350" role="img" aria-label="Projetos em destaque">
 <title>Projetos em destaque</title>
 
 <style>
-  .rise { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
+  .rise { animation: rise .8s cubic-bezier(.2,.7,.2,1) both; }
   @keyframes rise {
-    from { opacity: 0; transform: translateY(16px); }
+    from { opacity: 0; transform: translateY(10px); }
     to   { opacity: 1; transform: translateY(0); }
   }
-  .drift-a { animation: drift-a 16s ease-in-out infinite alternate; }
-  .drift-b { animation: drift-b 20s ease-in-out infinite alternate; }
-  .drift-c { animation: drift-c 24s ease-in-out infinite alternate; }
-  @keyframes drift-a {
-    from { transform: translate(0,0) scale(1); }
-    to   { transform: translate(80px,30px) scale(1.18); }
-  }
-  @keyframes drift-b {
-    from { transform: translate(0,0) scale(1.12); }
-    to   { transform: translate(-90px,20px) scale(1); }
-  }
-  @keyframes drift-c {
-    from { transform: translate(0,10px); }
-    to   { transform: translate(50px,-30px); }
-  }
-  .pulse { animation: pulse 2.2s ease-in-out infinite; }
-  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
-  .twinkle { animation: twinkle 3.4s ease-in-out infinite; }
-  @keyframes twinkle { 0%,100% { opacity: .15; } 50% { opacity: .9; } }
+  .pan-a { animation: pan-a 18s ease-in-out infinite alternate; }
+  .pan-b { animation: pan-b 24s ease-in-out infinite alternate; }
+  @keyframes pan-a { from { transform: translateX(-6px); }
+                     to   { transform: translateX(6px); } }
+  @keyframes pan-b { from { transform: translateX(5px); }
+                     to   { transform: translateX(-5px); } }
+  .blink { animation: blink 1.2s steps(1) infinite; }
+  @keyframes blink { 0%,60% { opacity: 1; } 61%,100% { opacity: 0; } }
 </style>
 
-<defs>
-  <radialGradient id="vignette" cx="50%" cy="42%" r="75%">
-    <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
-    <stop offset="100%" stop-color="#000000" stop-opacity="0.55"/>
-  </radialGradient>
-  <clipPath id="frame">
-    <rect width="1000" height="340" rx="22"/>
-  </clipPath>
-</defs>
-<rect width="1000" height="340" rx="22" fill="#05070a"/>
-<g clip-path="url(#frame)">
-
-<filter id="grain41">
-  <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2"
-                seed="41" stitchTiles="stitch"/>
-  <feColorMatrix type="saturate" values="0"/>
-</filter>
-<rect width="1000" height="340" rx="22" clip-path="url(#frame)" filter="url(#grain41)"
-      opacity="0.04"/>
-<text class="rise" style="animation-delay:0s" x="500" y="52" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="6" fill="#9aa4b2">PROJETOS EM DESTAQUE</text>
+<rect width="1000" height="350" fill="#0a0a0a"/>
+<text class="rise" style="animation-delay:0s" x="64" y="58" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="3" fill="#8a8a8a">03 — PROJETOS</text><line x1="64" y1="92" x2="936" y2="92" stroke="#262626" stroke-width="1"/>
 <g class="rise" style="animation-delay:0.15s">
-  <clipPath id="proj0">
-    <rect x="24" y="84" width="304" height="224" rx="20"/>
-  </clipPath>
-  <rect x="24" y="84" width="304" height="224" rx="20"
-        fill="#0b0e13"/>
-  <defs>
-<radialGradient id="aurora-0f766e" cx="50%" cy="50%" r="50%">
-  <stop offset="0%" stop-color="#0f766e" stop-opacity="0.9"/>
-  <stop offset="55%" stop-color="#0f766e" stop-opacity="0.45"/>
-  <stop offset="100%" stop-color="#0f766e" stop-opacity="0"/>
-</radialGradient></defs>
-  <g clip-path="url(#proj0)">
-    <ellipse class="drift-a" cx="85" cy="318"
-             rx="228" ry="150"
-             fill="url(#aurora-0f766e)" opacity="0.8"/>
-  </g>
-  <rect x="24" y="84" width="304" height="224" rx="20"
-        fill="none" stroke="rgba(255,255,255,0.09)"/>
-  <text x="52" y="140" font-family="Georgia, 'DejaVu Serif', 'Times New Roman', Times, serif" font-size="27"
-        font-weight="600" fill="#f5f7fa">Axis</text>
-  <text x="52" y="176" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
-        font-size="15" fill="#9aa4b2">Plataforma financeira</text>
-  <text x="52" y="200" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
-        font-size="15" fill="#9aa4b2">com IA generativa</text>
-  <text x="52" y="246" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13"
-        fill="#9aa4b2">React · Flask · PostgreSQL · Gemini</text>
-  <circle class="pulse" cx="58" cy="276" r="5" fill="#3fb950"/>
-  <text x="72" y="281" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13"
-        fill="#3fb950">Ativo</text>
-</g>
-<g class="rise" style="animation-delay:0.3s">
-  <clipPath id="proj1">
-    <rect x="348" y="84" width="304" height="224" rx="20"/>
-  </clipPath>
-  <rect x="348" y="84" width="304" height="224" rx="20"
-        fill="#0b0e13"/>
-  <defs>
-<radialGradient id="aurora-6d28d9" cx="50%" cy="50%" r="50%">
-  <stop offset="0%" stop-color="#6d28d9" stop-opacity="0.9"/>
-  <stop offset="55%" stop-color="#6d28d9" stop-opacity="0.45"/>
-  <stop offset="100%" stop-color="#6d28d9" stop-opacity="0"/>
-</radialGradient></defs>
-  <g clip-path="url(#proj1)">
-    <ellipse class="drift-a" cx="409" cy="318"
-             rx="228" ry="150"
-             fill="url(#aurora-6d28d9)" opacity="0.8"/>
-  </g>
-  <rect x="348" y="84" width="304" height="224" rx="20"
-        fill="none" stroke="rgba(255,255,255,0.09)"/>
-  <text x="376" y="140" font-family="Georgia, 'DejaVu Serif', 'Times New Roman', Times, serif" font-size="27"
-        font-weight="600" fill="#f5f7fa">CodeMorph</text>
-  <text x="376" y="176" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
-        font-size="15" fill="#9aa4b2">Converte HTML em</text>
-  <text x="376" y="200" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
-        font-size="15" fill="#9aa4b2">componentes usando IA</text>
-  <text x="376" y="246" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13"
-        fill="#9aa4b2">React · Flask · AI</text>
-  <circle class="pulse" cx="382" cy="276" r="5" fill="#3fb950"/>
-  <text x="396" y="281" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13"
-        fill="#3fb950">Em desenvolvimento</text>
-</g>
-<g class="rise" style="animation-delay:0.44999999999999996s">
-  <clipPath id="proj2">
-    <rect x="672" y="84" width="304" height="224" rx="20"/>
-  </clipPath>
-  <rect x="672" y="84" width="304" height="224" rx="20"
-        fill="#0b0e13"/>
-  <defs>
-<radialGradient id="aurora-991b1b" cx="50%" cy="50%" r="50%">
-  <stop offset="0%" stop-color="#991b1b" stop-opacity="0.9"/>
-  <stop offset="55%" stop-color="#991b1b" stop-opacity="0.45"/>
-  <stop offset="100%" stop-color="#991b1b" stop-opacity="0"/>
-</radialGradient></defs>
-  <g clip-path="url(#proj2)">
-    <ellipse class="drift-a" cx="733" cy="318"
-             rx="228" ry="150"
-             fill="url(#aurora-991b1b)" opacity="0.8"/>
-  </g>
-  <rect x="672" y="84" width="304" height="224" rx="20"
-        fill="none" stroke="rgba(255,255,255,0.09)"/>
-  <text x="700" y="140" font-family="Georgia, 'DejaVu Serif', 'Times New Roman', Times, serif" font-size="27"
-        font-weight="600" fill="#f5f7fa">Dashboard Java</text>
-  <text x="700" y="176" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
-        font-size="15" fill="#9aa4b2">Dashboard analítico</text>
-  <text x="700" y="200" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
-        font-size="15" fill="#9aa4b2">com Spring Boot</text>
-  <text x="700" y="246" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13"
-        fill="#9aa4b2">Java · Spring · SQL</text>
-  <circle class="pulse" cx="706" cy="276" r="5" fill="#3fb950"/>
-  <text x="720" y="281" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13"
-        fill="#3fb950">Concluído</text>
-</g>
-  <rect width="1000" height="340" rx="22" fill="url(#vignette)"/>
-</g>
-<rect width="1000" height="340" rx="22" fill="none"
-      stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
-</svg>
+  <text x="64" y="128" font-family="Georgia, 'DejaVu Serif', 'Times New Roman', Times, serif" font-size="24"
+        font-weight="600" fill="#ededed">Axis</text>
+  <text x="64" y="152" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11"
+        fill="#8a8a8a">React · Flask · PostgreSQL · Gemini</text>
+  <text x="380" y="128" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15"
+        fill="#8a8a8a">Plataforma financeira com IA generativa</text>
+  <circle cx="883" cy="124" r="3.5" fill="#ededed"/>
+  <text x="936" y="128" text-anchor="end" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace"
+        font-size="12" fill="#8a8a8a">Ativo</text>
+</g><line x1="64" y1="168" x2="936" y2="168" stroke="#262626" stroke-width="1"/>
+<g class="rise" style="animation-delay:0.27s">
+  <text x="64" y="204" font-family="Georgia, 'DejaVu Serif', 'Times New Roman', Times, serif" font-size="24"
+        font-weight="600" fill="#ededed">CodeMorph</text>
+  <text x="64" y="228" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11"
+        fill="#8a8a8a">React · Flask · AI</text>
+  <text x="380" y="204" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15"
+        fill="#8a8a8a">Converte HTML em componentes usando IA</text>
+  <circle cx="787" cy="200" r="3.5" fill="#ededed"/>
+  <text x="936" y="204" text-anchor="end" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace"
+        font-size="12" fill="#8a8a8a">Em desenvolvimento</text>
+</g><line x1="64" y1="244" x2="936" y2="244" stroke="#262626" stroke-width="1"/>
+<g class="rise" style="animation-delay:0.39s">
+  <text x="64" y="280" font-family="Georgia, 'DejaVu Serif', 'Times New Roman', Times, serif" font-size="24"
+        font-weight="600" fill="#ededed">Dashboard Java</text>
+  <text x="64" y="304" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11"
+        fill="#8a8a8a">Java · Spring · SQL</text>
+  <text x="380" y="280" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15"
+        fill="#8a8a8a">Dashboard analítico com Spring Boot</text>
+  <circle cx="853" cy="276" r="3.5" fill="#ededed"/>
+  <text x="936" y="280" text-anchor="end" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace"
+        font-size="12" fill="#8a8a8a">Concluído</text>
+</g><line x1="64" y1="320" x2="936" y2="320" stroke="#262626" stroke-width="1"/></svg>

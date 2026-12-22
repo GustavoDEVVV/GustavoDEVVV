@@ -23,27 +23,19 @@ HERO_PILLS = ["Full Stack", "Criador de conteúdo dev"]
 
 
 # ======================
-# BENTO (sobre)
+# SOBRE
 # ======================
 
-ABOUT_TITLE = ["Construindo interfaces", "que parecem vivas."]
-
 ABOUT_LINES = [
-    "> desenvolvedor full stack, foco em front-end e UX",
-    "> criador do DevQuest e do @gusta_dev0",
+    "Desenvolvedor full stack com foco em front-end e UX.",
+    "Crio o DevQuest, um RPG para aprender programação, e",
+    "compartilho a jornada como criador de conteúdo dev.",
 ]
 
-BENTO_CARDS = [
-    {
-        "label": "SEMPRE APRENDENDO",
-        "lines": ["aprendendo em público,", "um projeto por vez"],
-        "hue": "#7c3aed",
-    },
-    {
-        "label": "DETALHE IMPORTA",
-        "lines": ["detalhe, movimento e UX", "em cada tela"],
-        "hue": "#0ea5e9",
-    },
+ABOUT_POINTS = [
+    "criador do DevQuest",
+    "conteúdo dev no @gusta_dev0",
+    "Recife — PE",
 ]
 
 
@@ -117,6 +109,7 @@ PROJECTS = [
 SOCIALS = [
     {"id": "linkedin", "label": "LinkedIn", "width": 136},
     {"id": "instagram", "label": "Instagram", "width": 148},
+    {"id": "portfolio", "label": "Portfólio", "width": 140},
     {"id": "devquest", "label": "DevQuest", "width": 142},
     {"id": "email", "label": "Email", "width": 108},
 ]

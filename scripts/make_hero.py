@@ -1,48 +1,50 @@
-from aurora import (
-    SERIF, aurora_blobs, grain, pill_row, stars, svg_close, svg_open,
-)
-from config import AURORA, GENERATED, HERO_PILLS, NAME, TEXT
+from config import GENERATED, HERO_PILLS, NAME
+from minimal import INK, MONO, PAPER, SERIF, label, pill_row, svg_close, svg_open
 from utils import escape, save_file
 
 OUTPUT = GENERATED / "hero.svg"
-W, H = 1000, 400
+W, H = 1000, 340
 
 
 def build():
-    svg = svg_open(W, H, f"{NAME} — Full Stack e criador de conteúdo dev")
-
-    svg += aurora_blobs([
-        (180, 60, 340, 190, AURORA[0], "drift-a", 0.55),    # teal, topo-esq
-        (830, 40, 320, 180, AURORA[2], "drift-b", 0.48),    # roxo, topo-dir
-        (520, 430, 420, 200, AURORA[1], "drift-c", 0.40),   # verde, base
-        (60, 360, 240, 150, AURORA[3], "drift-b", 0.32),    # vermelho, canto
-    ])
-    svg += grain(W, H, seed=11)
-    svg += stars([(120, 90, 1.6), (880, 120, 1.4), (760, 300, 1.2),
-                  (210, 310, 1.3), (500, 60, 1.1)])
-
-    # Nome com brilho que atravessa o texto
+    svg = svg_open(W, H, f"{NAME} — Full Stack e criador de conteúdo dev", bg=PAPER)
     svg += f"""
 <defs>
-  <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-    <stop offset="0%" stop-color="{TEXT}"/>
-    <stop offset="45%" stop-color="{TEXT}"/>
-    <stop offset="55%" stop-color="#bfdbfe"/>
-    <stop offset="65%" stop-color="{TEXT}"/>
-    <stop offset="100%" stop-color="{TEXT}"/>
-    <animate attributeName="x1" values="-60%;40%" dur="6s"
-             repeatCount="indefinite"/>
-    <animate attributeName="x2" values="40%;140%" dur="6s"
-             repeatCount="indefinite"/>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#fafafa"/>
+    <stop offset="100%" stop-color="#dcdcdc"/>
   </linearGradient>
 </defs>
-<text class="rise" x="500" y="192" text-anchor="middle"
-      font-family="{SERIF}" font-size="72" font-weight="600"
-      fill="url(#nameGrad)">{escape(NAME)}</text>
+<rect width="{W}" height="{H}" fill="url(#sky)"/>
 """
+    svg += label(500, 66, "RECIFE — PE", delay=0.1, color="#666666")
+    # label() é alinhado à esquerda; recentraliza o texto do topo
+    svg = svg.replace('<text class="rise" style="animation-delay:0.1s" x="500"',
+                      '<text class="rise" style="animation-delay:0.1s" x="500" '
+                      'text-anchor="middle"')
+    svg += f"""
+<text class="rise" style="animation-delay:0.2s" x="500" y="138"
+      text-anchor="middle" font-family="{SERIF}" font-size="58"
+      font-weight="600" fill="{INK}">{escape(NAME)}</text>
+<text class="rise" style="animation-delay:0.35s" x="500" y="172"
+      text-anchor="middle" font-family="{MONO}" font-size="15"
+      fill="#555555">&lt;/&gt;</text>
+"""
+    svg += pill_row(500, 218, HERO_PILLS, delay=0.5, dark=False, size=13)
 
-    svg += pill_row(500, 282, HERO_PILLS, delay=0.3, size=14)
-    svg += svg_close(W, H)
+    # Montanhas em camadas de cinza, deriva bem lenta
+    svg += """
+<g class="pan-a">
+  <path d="M-30,340 L-30,300 L170,240 L350,292 L540,228 L720,288
+           L880,242 L1030,288 L1030,340 Z" fill="#b8b8b8" opacity="0.65"/>
+</g>
+<g class="pan-b">
+  <path d="M-30,340 L-30,322 L210,272 L430,318 L650,266 L850,314
+           L1030,284 L1030,340 Z" fill="#6e6e6e" opacity="0.8"/>
+</g>
+<path d="M0,340 L0,322 Q260,282 520,314 T1000,306 L1000,340 Z" fill="#111111"/>
+"""
+    svg += svg_close()
     return svg
 
 

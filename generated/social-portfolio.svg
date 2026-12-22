@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="44"
+     viewBox="0 0 140 44" role="img" aria-label="Portfólio">
+<title>Portfólio</title>
+<rect width="140" height="44" rx="22" fill="#0a0a0a"
+      stroke="#333333"/>
+
+  <circle cx="28" cy="22" r="9" fill="none" stroke="#ededed" stroke-width="1.8"/>
+  <path d="M19 22 H37 M28 13 C24 17 24 27 28 31 C32 27 32 17 28 13"
+        fill="none" stroke="#ededed" stroke-width="1.5"/>
+<text x="82" y="28" text-anchor="middle"
+      font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600"
+      fill="#ededed">Portfólio</text>
+</svg>
