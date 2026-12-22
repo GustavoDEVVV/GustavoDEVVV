@@ -15,6 +15,29 @@
                      to   { transform: translateX(6px); } }
   @keyframes pan-b { from { transform: translateX(5px); }
                      to   { transform: translateX(-5px); } }
+  .float { animation: float 6s ease-in-out infinite alternate;
+           transform-box: fill-box; transform-origin: center; }
+  @keyframes float {
+    from { transform: translateY(-7px) rotate(-2deg); }
+    to   { transform: translateY(7px) rotate(2deg); }
+  }
+  .twinkle { animation: twinkle 3.2s ease-in-out infinite; }
+  @keyframes twinkle { 0%,100% { opacity: .2; } 50% { opacity: 1; } }
+  .pill rect, .pill text { transition: fill .25s ease; }
+  .pill:hover rect { fill: #ededed; }
+  .pill:hover text { fill: #111111; }
+  .hi rect { animation: hi-rect 15s ease-in-out infinite;
+             animation-delay: var(--d, 0s); }
+  .hi text { animation: hi-text 15s ease-in-out infinite;
+             animation-delay: var(--d, 0s); }
+  @keyframes hi-rect {
+    0%, 9%, 100% { fill: rgba(237,237,237,0); }
+    2.5%, 6.5%   { fill: #ededed; }
+  }
+  @keyframes hi-text {
+    0%, 9%, 100% { fill: #ededed; }
+    2.5%, 6.5%   { fill: #111111; }
+  }
   .blink { animation: blink 1.2s steps(1) infinite; }
   @keyframes blink { 0%,60% { opacity: 1; } 61%,100% { opacity: 0; } }
 </style>
@@ -28,6 +51,8 @@
         fill="#8a8a8a">React · Flask · PostgreSQL · Gemini</text>
   <text x="370" y="128" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15"
         fill="#8a8a8a">Educação financeira com IA e mercado em tempo real</text>
+  <text x="936" y="128" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="16" fill="#8a8a8a">&#8599;</text>
   <text x="936" y="152" text-anchor="end" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace"
         font-size="11" fill="#8a8a8a">axis-azure.vercel.app</text>
 </g><line x1="64" y1="168" x2="936" y2="168" stroke="#262626" stroke-width="1"/>
@@ -38,6 +63,8 @@
         fill="#8a8a8a">React · Flask · IA Generativa · Lighthouse 95</text>
   <text x="370" y="204" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15"
         fill="#8a8a8a">Converte HTML em componentes React, Vue e Angular com IA</text>
+  <text x="936" y="204" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="16" fill="#8a8a8a">&#8599;</text>
   <text x="936" y="228" text-anchor="end" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace"
         font-size="11" fill="#8a8a8a">code-morph-wine.vercel.app</text>
 </g><line x1="64" y1="244" x2="936" y2="244" stroke="#262626" stroke-width="1"/>
@@ -48,6 +75,8 @@
         fill="#8a8a8a">React · Vite · MediaPipe.js · GSAP</text>
   <text x="370" y="280" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15"
         fill="#8a8a8a">Jogos com detecção de movimento e gestos no navegador</text>
+  <text x="936" y="280" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="16" fill="#8a8a8a">&#8599;</text>
   <text x="936" y="304" text-anchor="end" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace"
         font-size="11" fill="#8a8a8a">movimente-ruddy.vercel.app</text>
 </g><line x1="64" y1="320" x2="936" y2="320" stroke="#262626" stroke-width="1"/>
@@ -58,6 +87,8 @@
         fill="#8a8a8a">Java · Spring Boot · SQL · Docker</text>
   <text x="370" y="356" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15"
         fill="#8a8a8a">CRUD completo com API REST e validação no back-end</text>
+  <text x="936" y="356" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="16" fill="#8a8a8a">&#8599;</text>
   <text x="936" y="380" text-anchor="end" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace"
         font-size="11" fill="#8a8a8a">dash-board-java.vercel.app</text>
 </g><line x1="64" y1="396" x2="936" y2="396" stroke="#262626" stroke-width="1"/></svg>

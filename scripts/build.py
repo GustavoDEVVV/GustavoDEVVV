@@ -7,6 +7,7 @@ sys.path.append("scripts")
 from config import GENERATED
 
 
+import make_analytics
 import make_bento
 import make_hero
 import make_projects
@@ -31,6 +32,7 @@ for name, module in [
     ("stack", make_stack),
     ("projetos", make_projects),
     ("trajetória", make_trajetoria),
+    ("analytics", make_analytics),
     ("sociais", make_socials),
 ]:
     print(f"Gerando {name}...")

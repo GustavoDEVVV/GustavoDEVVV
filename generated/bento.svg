@@ -15,6 +15,29 @@
                      to   { transform: translateX(6px); } }
   @keyframes pan-b { from { transform: translateX(5px); }
                      to   { transform: translateX(-5px); } }
+  .float { animation: float 6s ease-in-out infinite alternate;
+           transform-box: fill-box; transform-origin: center; }
+  @keyframes float {
+    from { transform: translateY(-7px) rotate(-2deg); }
+    to   { transform: translateY(7px) rotate(2deg); }
+  }
+  .twinkle { animation: twinkle 3.2s ease-in-out infinite; }
+  @keyframes twinkle { 0%,100% { opacity: .2; } 50% { opacity: 1; } }
+  .pill rect, .pill text { transition: fill .25s ease; }
+  .pill:hover rect { fill: #ededed; }
+  .pill:hover text { fill: #111111; }
+  .hi rect { animation: hi-rect 15s ease-in-out infinite;
+             animation-delay: var(--d, 0s); }
+  .hi text { animation: hi-text 15s ease-in-out infinite;
+             animation-delay: var(--d, 0s); }
+  @keyframes hi-rect {
+    0%, 9%, 100% { fill: rgba(237,237,237,0); }
+    2.5%, 6.5%   { fill: #ededed; }
+  }
+  @keyframes hi-text {
+    0%, 9%, 100% { fill: #ededed; }
+    2.5%, 6.5%   { fill: #111111; }
+  }
   .blink { animation: blink 1.2s steps(1) infinite; }
   @keyframes blink { 0%,60% { opacity: 1; } 61%,100% { opacity: 0; } }
 </style>
@@ -58,18 +81,93 @@
       y="430" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13"
       fill="#8a8a8a">— Recife — PE</text>
 <g class="rise" style="animation-delay:0.4s">
-  <circle cx="815" cy="241" r="78" fill="none" stroke="#2a2a2a"/>
-  <circle cx="815" cy="241" r="46" fill="none" stroke="#2a2a2a"/>
-  <circle cx="815" cy="241" r="4" fill="#ededed"/>
-  <circle r="3.5" fill="#ededed">
-    <animateMotion dur="16s" repeatCount="indefinite"
-      path="M 737,241 a 78,78 0 1,0 156,0 a 78,78 0 1,0 -156,0"/>
-  </circle>
-  <circle r="2.5" fill="#8a8a8a">
-    <animateMotion dur="10s" repeatCount="indefinite"
-      path="M 861,241 a 46,46 0 1,1 -92,0 a 46,46 0 1,1 92,0"/>
-  </circle>
-  <path d="M 911 157 l 2 6 l 6 2 l -6 2 l -2 6 l -2 -6
-           l -6 -2 l 6 -2 Z" fill="#ededed"/>
+  <g transform="rotate(-18 800 241)">
+    <ellipse cx="800" cy="241" rx="128" ry="54" fill="none"
+             stroke="#2a2a2a" stroke-dasharray="2 6"/>
+  </g>
+  <g transform="rotate(26 800 241)">
+    <ellipse cx="800" cy="241" rx="104" ry="72" fill="none"
+             stroke="#222222" stroke-dasharray="2 6"/>
+  </g>
+  <path class="twinkle" d="M 918 137 l 2 6 l 6 2 l -6 2
+        l -2 6 l -2 -6 l -6 -2 l 6 -2 Z" fill="#ededed"/>
+  <path class="twinkle" style="animation-delay:1.4s"
+        d="M 674 325 l 1.6 5 l 5 1.6 l -5 1.6 l -1.6 5
+           l -1.6 -5 l -5 -1.6 l 5 -1.6 Z" fill="#8a8a8a"/>
+  <circle class="twinkle" style="animation-delay:0.7s"
+          cx="692" cy="149" r="1.8" fill="#ededed"/>
+</g>
+
+<g transform="translate(800 241) scale(1.15)">
+ <g class="float">
+  <path d="M -28,12 Q -80,34 -72,84" fill="none" stroke="#8a8a8a"
+        stroke-width="1.6" stroke-dasharray="3 5"/>
+  <circle cx="-72" cy="86" r="3" fill="none" stroke="#8a8a8a"/>
+  <rect x="-42" y="-30" width="24" height="62" rx="10"
+        fill="#141414" stroke="#8a8a8a" stroke-width="1.6"/>
+  
+  <path d="M -24,-16 Q -52,-4 -56,24" fill="none" stroke="#ededed" stroke-width="14"
+        stroke-linecap="round"/>
+  <path d="M -24,-16 Q -52,-4 -56,24" fill="none" stroke="#161616" stroke-width="10"
+        stroke-linecap="round"/>
+  <path d="M 24,-18 Q 50,-32 57,-58" fill="none" stroke="#ededed" stroke-width="14"
+        stroke-linecap="round"/>
+  <path d="M 24,-18 Q 50,-32 57,-58" fill="none" stroke="#161616" stroke-width="10"
+        stroke-linecap="round"/>
+  <path d="M -12,34 Q -27,62 -18,88" fill="none" stroke="#ededed" stroke-width="14"
+        stroke-linecap="round"/>
+  <path d="M -12,34 Q -27,62 -18,88" fill="none" stroke="#161616" stroke-width="10"
+        stroke-linecap="round"/>
+  <path d="M 14,34 Q 35,56 31,84" fill="none" stroke="#ededed" stroke-width="14"
+        stroke-linecap="round"/>
+  <path d="M 14,34 Q 35,56 31,84" fill="none" stroke="#161616" stroke-width="10"
+        stroke-linecap="round"/>
+  <circle cx="-56" cy="28" r="8.5" fill="#161616" stroke="#ededed" stroke-width="2"/>
+  <circle cx="58" cy="-62" r="8.5" fill="#161616" stroke="#ededed" stroke-width="2"/>
+  <ellipse cx="-17" cy="92" rx="11" ry="6" fill="#161616"
+           stroke="#ededed" stroke-width="2"/>
+  <ellipse cx="32" cy="88" rx="11" ry="6" fill="#161616"
+           stroke="#ededed" stroke-width="2"/>
+  <rect x="-27" y="-32" width="54" height="70" rx="21"
+        fill="#161616" stroke="#ededed" stroke-width="2.2"/>
+  <rect x="-14" y="-14" width="28" height="21" rx="5"
+        fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+  <circle cx="-6" cy="-7" r="2.4" fill="#ededed"/>
+  <circle cx="3" cy="-7" r="2.4" fill="#8a8a8a"/>
+  <line x1="-11" y1="1" x2="11" y2="1" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="-24" y1="24" x2="24" y2="24" stroke="#8a8a8a" stroke-width="1.5"/>
+  <circle cx="0" cy="-60" r="31" fill="#101010"
+          stroke="#ededed" stroke-width="2.4"/>
+  <ellipse cx="3" cy="-60" rx="19" ry="15.5" fill="#2b2b2b"
+           stroke="#8a8a8a" stroke-width="1.5"/>
+  <path d="M -9,-70 Q -2,-76 8,-74" fill="none" stroke="#ededed"
+        stroke-width="2.4" stroke-linecap="round"/>
+ </g>
+</g>
+
+<g transform="rotate(-18 800 241)">
+  <g transform="translate(688 195)">
+    <animateMotion dur="18s" begin="-3s" repeatCount="indefinite"
+      path="M 672,241 a 128,54 0 1,0 256,0 a 128,54 0 1,0 -256,0"/>
+    <circle r="10" fill="#d9d9d9"/>
+    <ellipse rx="18" ry="5" fill="none" stroke="#ededed" stroke-width="1.6"
+             transform="rotate(-16)"/>
+  </g>
+</g>
+<g transform="rotate(26 800 241)">
+  <g transform="translate(918 299)">
+    <animateMotion dur="12s" begin="-2s" repeatCount="indefinite"
+      path="M 904,241 a 104,72 0 1,1 -208,0 a 104,72 0 1,1 208,0"/>
+    <circle r="6.5" fill="#9a9a9a"/>
+    <circle cx="-2" cy="-1.5" r="1.6" fill="#6e6e6e"/>
+    <circle cx="2.4" cy="2" r="1.2" fill="#6e6e6e"/>
+  </g>
+</g>
+<g transform="rotate(-18 800 241)">
+  <g transform="translate(742 349)">
+    <animateMotion dur="9s" begin="-4.5s" repeatCount="indefinite"
+      path="M 672,241 a 128,54 0 1,0 256,0 a 128,54 0 1,0 -256,0"/>
+    <circle r="4" fill="#ededed"/>
+  </g>
 </g>
 <line x1="64" y1="481" x2="936" y2="481" stroke="#262626" stroke-width="1"/></svg>

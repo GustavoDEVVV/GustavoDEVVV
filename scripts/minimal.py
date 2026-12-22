@@ -29,6 +29,29 @@ STYLE = """
                      to   { transform: translateX(6px); } }
   @keyframes pan-b { from { transform: translateX(5px); }
                      to   { transform: translateX(-5px); } }
+  .float { animation: float 6s ease-in-out infinite alternate;
+           transform-box: fill-box; transform-origin: center; }
+  @keyframes float {
+    from { transform: translateY(-7px) rotate(-2deg); }
+    to   { transform: translateY(7px) rotate(2deg); }
+  }
+  .twinkle { animation: twinkle 3.2s ease-in-out infinite; }
+  @keyframes twinkle { 0%,100% { opacity: .2; } 50% { opacity: 1; } }
+  .pill rect, .pill text { transition: fill .25s ease; }
+  .pill:hover rect { fill: #ededed; }
+  .pill:hover text { fill: #111111; }
+  .hi rect { animation: hi-rect 15s ease-in-out infinite;
+             animation-delay: var(--d, 0s); }
+  .hi text { animation: hi-text 15s ease-in-out infinite;
+             animation-delay: var(--d, 0s); }
+  @keyframes hi-rect {
+    0%, 9%, 100% { fill: rgba(237,237,237,0); }
+    2.5%, 6.5%   { fill: #ededed; }
+  }
+  @keyframes hi-text {
+    0%, 9%, 100% { fill: #ededed; }
+    2.5%, 6.5%   { fill: #111111; }
+  }
   .blink { animation: blink 1.2s steps(1) infinite; }
   @keyframes blink { 0%,60% { opacity: 1; } 61%,100% { opacity: 0; } }
 </style>
@@ -64,15 +87,18 @@ def hairline(x1, x2, y, color=LINE):
     )
 
 
-def pill(cx, cy, text, delay=0, dark=True, size=13, height=34, pad=18, mono=True):
+def pill(cx, cy, text, delay=0, dark=True, size=13, height=34, pad=18, mono=True,
+         hi_delay=None):
     width = int(len(text) * size * (0.62 if mono else 0.58)) + pad * 2
     x = cx - width / 2
     y = cy - height / 2
     stroke = "#333333" if dark else "#111111"
     fill_text = TEXT if dark else INK
     font = MONO if mono else SANS
+    hi = " hi" if hi_delay is not None else ""
+    var = f"--d:{hi_delay}s; " if hi_delay is not None else ""
     svg = f"""
-<g class="rise" style="animation-delay:{delay}s">
+<g class="rise pill{hi}" style="{var}animation-delay:{delay}s">
   <rect x="{x:.0f}" y="{y:.0f}" width="{width}" height="{height}"
         rx="{height // 2}" fill="none" stroke="{stroke}"/>
   <text x="{cx}" y="{cy + size * 0.36:.0f}" text-anchor="middle"
@@ -94,12 +120,14 @@ def pill_row(cx, cy, texts, delay=0, dark=True, size=13, gap=10, height=34):
     return "\n".join(out)
 
 
-def pill_row_left(x, cy, texts, delay=0, size=13, gap=10, height=34):
+def pill_row_left(x, cy, texts, delay=0, size=13, gap=10, height=34,
+                  hi_start=None):
     out = []
     for i, text in enumerate(texts):
         width = int(len(text) * size * 0.62) + 36
+        hi = None if hi_start is None else hi_start + i
         svg, _ = pill(x + width / 2, cy, text, delay=delay + i * 0.08,
-                      dark=True, size=size, height=height)
+                      dark=True, size=size, height=height, hi_delay=hi)
         out.append(svg)
         x += width + gap
     return "\n".join(out)

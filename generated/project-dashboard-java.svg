@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="76"
+     viewBox="0 0 1000 76" role="img" aria-label="Dashboard Java — dash-board-java.vercel.app">
+<title>Dashboard Java — dash-board-java.vercel.app</title>
+
+<style>
+  .rise { animation: rise .8s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  .pan-a { animation: pan-a 18s ease-in-out infinite alternate; }
+  .pan-b { animation: pan-b 24s ease-in-out infinite alternate; }
+  @keyframes pan-a { from { transform: translateX(-6px); }
+                     to   { transform: translateX(6px); } }
+  @keyframes pan-b { from { transform: translateX(5px); }
+                     to   { transform: translateX(-5px); } }
+  .float { animation: float 6s ease-in-out infinite alternate;
+           transform-box: fill-box; transform-origin: center; }
+  @keyframes float {
+    from { transform: translateY(-7px) rotate(-2deg); }
+    to   { transform: translateY(7px) rotate(2deg); }
+  }
+  .twinkle { animation: twinkle 3.2s ease-in-out infinite; }
+  @keyframes twinkle { 0%,100% { opacity: .2; } 50% { opacity: 1; } }
+  .pill rect, .pill text { transition: fill .25s ease; }
+  .pill:hover rect { fill: #ededed; }
+  .pill:hover text { fill: #111111; }
+  .hi rect { animation: hi-rect 15s ease-in-out infinite;
+             animation-delay: var(--d, 0s); }
+  .hi text { animation: hi-text 15s ease-in-out infinite;
+             animation-delay: var(--d, 0s); }
+  @keyframes hi-rect {
+    0%, 9%, 100% { fill: rgba(237,237,237,0); }
+    2.5%, 6.5%   { fill: #ededed; }
+  }
+  @keyframes hi-text {
+    0%, 9%, 100% { fill: #ededed; }
+    2.5%, 6.5%   { fill: #111111; }
+  }
+  .blink { animation: blink 1.2s steps(1) infinite; }
+  @keyframes blink { 0%,60% { opacity: 1; } 61%,100% { opacity: 0; } }
+</style>
+
+<rect width="1000" height="76" fill="#0a0a0a"/>
+
+<g class="rise" style="animation-delay:0.4s">
+  <text x="64" y="36" font-family="Georgia, 'DejaVu Serif', 'Times New Roman', Times, serif" font-size="24"
+        font-weight="600" fill="#ededed">Dashboard Java</text>
+  <text x="64" y="60" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11"
+        fill="#8a8a8a">Java · Spring Boot · SQL · Docker</text>
+  <text x="370" y="36" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15"
+        fill="#8a8a8a">CRUD completo com API REST e validação no back-end</text>
+  <text x="936" y="36" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="16" fill="#8a8a8a">&#8599;</text>
+  <text x="936" y="60" text-anchor="end" font-family="'SF Mono', Consolas, 'Liberation Mono', monospace"
+        font-size="11" fill="#8a8a8a">dash-board-java.vercel.app</text>
+</g><line x1="64" y1="75" x2="936" y2="75" stroke="#262626" stroke-width="1"/></svg>
