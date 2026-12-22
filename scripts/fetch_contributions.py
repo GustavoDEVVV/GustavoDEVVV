@@ -92,6 +92,7 @@ def compute(days):
         "total_last_year": total,
         "current_streak": current,
         "longest_streak": longest,
+        "last_31_days": days[-31:],
         "updated": date.today().isoformat(),
     }
 

@@ -9,6 +9,7 @@ from config import GENERATED
 
 import make_analytics
 import make_bento
+import make_graph
 import make_hero
 import make_projects
 import make_socials
@@ -33,6 +34,7 @@ for name, module in [
     ("projetos", make_projects),
     ("trajetória", make_trajetoria),
     ("analytics", make_analytics),
+    ("gráfico", make_graph),
     ("sociais", make_socials),
 ]:
     print(f"Gerando {name}...")

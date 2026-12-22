@@ -19,4 +19,6 @@
 
 <img src="./generated/analytics.svg" width="100%" alt="GitHub: contribuições no último ano, sequência atual e maior sequência"/>
 
+<img src="./generated/graph.svg" width="100%" alt="Gráfico de contribuições dos últimos 31 dias"/>
+
 </div>
