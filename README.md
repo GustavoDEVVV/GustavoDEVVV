@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./generated/hero.svg" width="100%" alt="Gustavo Domingues — Full Stack · Front-End · UX"/>
+<img src="./generated/hero.svg" width="100%" alt="Gustavo Domingues — Full Stack e criador de conteúdo dev"/>
 
-<img src="./generated/bento.svg" width="100%" alt="Building interfaces that feel alive. Full stack developer com foco em front-end e UX, criador do DevQuest e do @gusta_dev0"/>
+<img src="./generated/bento.svg" width="100%" alt="Construindo interfaces que parecem vivas. Desenvolvedor full stack com foco em front-end e UX, criador do DevQuest e do @gusta_dev0"/>
 
-<img src="./generated/stack.svg" width="100%" alt="Stack: React, JavaScript, Python, Java, Flask, Spring, PostgreSQL, Docker, Figma e Git"/>
+<img src="./generated/stack.svg" width="100%" alt="Tecnologias: React, JavaScript, Python, Java, Flask, Spring, PostgreSQL, Docker, Figma e Git"/>
 
 <img src="./generated/projects.svg" width="100%" alt="Projetos em destaque: Axis, CodeMorph e Dashboard Java"/>
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="264"
-     viewBox="0 0 1000 264" role="img" aria-label="Stack — React, JavaScript, Python, Java, Flask, Spring, PostgreSQL, Docker, Figma, Git">
-<title>Stack — React, JavaScript, Python, Java, Flask, Spring, PostgreSQL, Docker, Figma, Git</title>
+     viewBox="0 0 1000 264" role="img" aria-label="Tecnologias — React, JavaScript, Python, Java, Flask, Spring, PostgreSQL, Docker, Figma, Git">
+<title>Tecnologias — React, JavaScript, Python, Java, Flask, Spring, PostgreSQL, Docker, Figma, Git</title>
 
 <style>
   .rise { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
@@ -78,7 +78,7 @@
 </filter>
 <rect width="1000" height="264" rx="22" clip-path="url(#frame)" filter="url(#grain31)"
       opacity="0.04"/>
-<text class="rise" style="animation-delay:0s" x="500" y="52" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="6" fill="#9aa4b2">STACK</text>
+<text class="rise" style="animation-delay:0s" x="500" y="52" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="6" fill="#9aa4b2">TECNOLOGIAS</text>
 <g class="rise" style="animation-delay:0.15s">
   <rect x="226" y="82" width="91" height="40"
         rx="20" fill="rgba(255,255,255,0.05)"

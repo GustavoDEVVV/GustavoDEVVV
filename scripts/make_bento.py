@@ -41,7 +41,7 @@ def build():
     # --- cartão principal (about) ---
     x, y, w, h = MAIN
     svg += card(x, y, w, h, "#991b1b", 0, 1)
-    svg += label(x + 36, y + 52, "ABOUT", anchor="start", delay=0.1)
+    svg += label(x + 36, y + 52, "SOBRE", anchor="start", delay=0.1)
     for i, line in enumerate(ABOUT_TITLE):
         svg += f"""
 <text class="rise" style="animation-delay:{0.2 + i * 0.15}s"

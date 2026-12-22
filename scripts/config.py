@@ -16,34 +16,31 @@ NAME = "Gustavo Domingues"
 
 USERNAME = "GustavoDEVVV"
 
-ROLE = "Full Stack Developer (Focus in Front End and UX)"
-
-# Linha espaçada do hero, no estilo "DESIGN · CODE · CREATE"
-TAGLINE = "FULL STACK · FRONT-END · UX"
+ROLE = "Desenvolvedor Full Stack (foco em Front-End e UX)"
 
 # Pílulas do hero
-HERO_PILLS = ["front-end", "ux design", "dev content"]
+HERO_PILLS = ["Full Stack", "Criador de conteúdo dev"]
 
 
 # ======================
 # BENTO (sobre)
 # ======================
 
-ABOUT_TITLE = ["Building interfaces", "that feel alive."]
+ABOUT_TITLE = ["Construindo interfaces", "que parecem vivas."]
 
 ABOUT_LINES = [
-    "> full stack developer, foco em front-end e UX",
+    "> desenvolvedor full stack, foco em front-end e UX",
     "> criador do DevQuest e do @gusta_dev0",
 ]
 
 BENTO_CARDS = [
     {
-        "label": "ALWAYS LEARNING",
+        "label": "SEMPRE APRENDENDO",
         "lines": ["aprendendo em público,", "um projeto por vez"],
         "hue": "#7c3aed",
     },
     {
-        "label": "CRAFT MATTERS",
+        "label": "DETALHE IMPORTA",
         "lines": ["detalhe, movimento e UX", "em cada tela"],
         "hue": "#0ea5e9",
     },
@@ -93,21 +90,21 @@ PROJECTS = [
         "name": "Axis",
         "description": ["Plataforma financeira", "com IA generativa"],
         "stack": "React · Flask · PostgreSQL · Gemini",
-        "status": "Active",
+        "status": "Ativo",
         "hue": "#0f766e",
     },
     {
         "name": "CodeMorph",
         "description": ["Converte HTML em", "componentes usando IA"],
         "stack": "React · Flask · AI",
-        "status": "Development",
+        "status": "Em desenvolvimento",
         "hue": "#6d28d9",
     },
     {
         "name": "Dashboard Java",
         "description": ["Dashboard analítico", "com Spring Boot"],
         "stack": "Java · Spring · SQL",
-        "status": "Completed",
+        "status": "Concluído",
         "hue": "#991b1b",
     },
 ]

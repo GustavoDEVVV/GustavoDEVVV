@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="356"
-     viewBox="0 0 1000 356" role="img" aria-label="Sobre — Building interfaces that feel alive.">
-<title>Sobre — Building interfaces that feel alive.</title>
+     viewBox="0 0 1000 356" role="img" aria-label="Sobre — Construindo interfaces que parecem vivas.">
+<title>Sobre — Construindo interfaces que parecem vivas.</title>
 
 <style>
   .rise { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
@@ -71,16 +71,16 @@
   </g>
   <rect x="12" y="12" width="624" height="332" rx="20" fill="none"
         stroke="rgba(255,255,255,0.09)"/>
-</g><text class="rise" style="animation-delay:0.1s" x="48" y="64" text-anchor="start" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="4" fill="#9aa4b2">ABOUT</text>
+</g><text class="rise" style="animation-delay:0.1s" x="48" y="64" text-anchor="start" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="4" fill="#9aa4b2">SOBRE</text>
 <text class="rise" style="animation-delay:0.2s"
       x="48" y="124" font-family="Georgia, 'DejaVu Serif', 'Times New Roman', Times, serif"
-      font-size="44" font-weight="600" fill="#f5f7fa">Building interfaces</text>
+      font-size="44" font-weight="600" fill="#f5f7fa">Construindo interfaces</text>
 <text class="rise" style="animation-delay:0.35s"
       x="48" y="176" font-family="Georgia, 'DejaVu Serif', 'Times New Roman', Times, serif"
-      font-size="44" font-weight="600" fill="#f5f7fa">that feel alive.</text>
+      font-size="44" font-weight="600" fill="#f5f7fa">que parecem vivas.</text>
 <text class="rise" style="animation-delay:0.55s"
       x="48" y="260" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
-      font-size="16" fill="#9aa4b2">&gt; full stack developer, foco em front-end e UX</text>
+      font-size="16" fill="#9aa4b2">&gt; desenvolvedor full stack, foco em front-end e UX</text>
 <text class="rise" style="animation-delay:0.7000000000000001s"
       x="48" y="290" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
       font-size="16" fill="#9aa4b2">&gt; criador do DevQuest e do @gusta_dev0</text><circle class="twinkle" style="animation-delay:0.0s" cx="532" cy="72" r="1.5" fill="#ffffff"/>
@@ -106,7 +106,7 @@
   </g>
   <rect x="652" y="12" width="336" height="158" rx="20" fill="none"
         stroke="rgba(255,255,255,0.09)"/>
-</g><text class="rise" style="animation-delay:0.35s" x="820.0" y="68" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="5" fill="#9aa4b2">ALWAYS LEARNING</text>
+</g><text class="rise" style="animation-delay:0.35s" x="820.0" y="68" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="5" fill="#9aa4b2">SEMPRE APRENDENDO</text>
 <text class="rise" style="animation-delay:0.45s"
       x="820.0" y="104" text-anchor="middle"
       font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#9aa4b2">aprendendo em público,</text>
@@ -138,7 +138,7 @@
   </g>
   <rect x="652" y="186" width="336" height="158" rx="20" fill="none"
         stroke="rgba(255,255,255,0.09)"/>
-</g><text class="rise" style="animation-delay:0.5s" x="820.0" y="242" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="5" fill="#9aa4b2">CRAFT MATTERS</text>
+</g><text class="rise" style="animation-delay:0.5s" x="820.0" y="242" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" letter-spacing="5" fill="#9aa4b2">DETALHE IMPORTA</text>
 <text class="rise" style="animation-delay:0.6s"
       x="820.0" y="278" text-anchor="middle"
       font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#9aa4b2">detalhe, movimento e UX</text>

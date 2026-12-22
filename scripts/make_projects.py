@@ -14,7 +14,7 @@ CARD_W, CARD_H, GAP, TOP = 304, 224, 20, 84
 def build():
     svg = svg_open(W, H, "Projetos em destaque")
     svg += grain(W, H, seed=41, opacity=0.04)
-    svg += label(500, 52, "SELECTED WORK", size=13, spacing=6)
+    svg += label(500, 52, "PROJETOS EM DESTAQUE", size=13, spacing=6)
 
     total = CARD_W * len(PROJECTS) + GAP * (len(PROJECTS) - 1)
     start_x = (W - total) / 2

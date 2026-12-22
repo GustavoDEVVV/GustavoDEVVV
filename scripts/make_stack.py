@@ -29,7 +29,7 @@ def languages_line():
 
 
 def build():
-    svg = svg_open(W, H, "Stack — " + ", ".join(sum(STACK, [])))
+    svg = svg_open(W, H, "Tecnologias — " + ", ".join(sum(STACK, [])))
     svg += aurora_blobs([
         (500, 320, 460, 190, AURORA[4], "drift-c", 0.45),
         (500, 120, 380, 150, AURORA[1], "drift-a", 0.25),
@@ -37,7 +37,7 @@ def build():
         (920, -20, 260, 140, AURORA[2], "drift-b", 0.40),
     ])
     svg += grain(W, H, seed=31, opacity=0.04)
-    svg += label(500, 52, "STACK", size=13, spacing=6)
+    svg += label(500, 52, "TECNOLOGIAS", size=13, spacing=6)
     svg += pill_row(500, 102, STACK[0], delay=0.15, size=15, height=40, pad=24)
     svg += pill_row(500, 160, STACK[1], delay=0.4, size=15, height=40, pad=24)
     svg += languages_line()

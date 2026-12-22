@@ -1,7 +1,7 @@
 from aurora import (
-    SERIF, aurora_blobs, grain, label, pill_row, stars, svg_close, svg_open,
+    SERIF, aurora_blobs, grain, pill_row, stars, svg_close, svg_open,
 )
-from config import AURORA, GENERATED, HERO_PILLS, NAME, TAGLINE, TEXT
+from config import AURORA, GENERATED, HERO_PILLS, NAME, TEXT
 from utils import escape, save_file
 
 OUTPUT = GENERATED / "hero.svg"
@@ -9,7 +9,7 @@ W, H = 1000, 400
 
 
 def build():
-    svg = svg_open(W, H, f"{NAME} — {TAGLINE}")
+    svg = svg_open(W, H, f"{NAME} — Full Stack e criador de conteúdo dev")
 
     svg += aurora_blobs([
         (180, 60, 340, 190, AURORA[0], "drift-a", 0.55),    # teal, topo-esq
@@ -36,13 +36,12 @@ def build():
              repeatCount="indefinite"/>
   </linearGradient>
 </defs>
-<text class="rise" x="500" y="185" text-anchor="middle"
+<text class="rise" x="500" y="192" text-anchor="middle"
       font-family="{SERIF}" font-size="72" font-weight="600"
       fill="url(#nameGrad)">{escape(NAME)}</text>
 """
 
-    svg += label(500, 232, TAGLINE, delay=0.25, size=15, spacing=7)
-    svg += pill_row(500, 292, HERO_PILLS, delay=0.45, size=14)
+    svg += pill_row(500, 282, HERO_PILLS, delay=0.3, size=14)
     svg += svg_close(W, H)
     return svg
 

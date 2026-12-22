@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400"
-     viewBox="0 0 1000 400" role="img" aria-label="Gustavo Domingues — FULL STACK · FRONT-END · UX">
-<title>Gustavo Domingues — FULL STACK · FRONT-END · UX</title>
+     viewBox="0 0 1000 400" role="img" aria-label="Gustavo Domingues — Full Stack e criador de conteúdo dev">
+<title>Gustavo Domingues — Full Stack e criador de conteúdo dev</title>
 
 <style>
   .rise { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
@@ -96,32 +96,24 @@
              repeatCount="indefinite"/>
   </linearGradient>
 </defs>
-<text class="rise" x="500" y="185" text-anchor="middle"
+<text class="rise" x="500" y="192" text-anchor="middle"
       font-family="Georgia, 'DejaVu Serif', 'Times New Roman', Times, serif" font-size="72" font-weight="600"
       fill="url(#nameGrad)">Gustavo Domingues</text>
-<text class="rise" style="animation-delay:0.25s" x="500" y="232" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="7" fill="#9aa4b2">FULL STACK · FRONT-END · UX</text>
-<g class="rise" style="animation-delay:0.45s">
-  <rect x="310" y="275" width="113" height="34"
+
+<g class="rise" style="animation-delay:0.3s">
+  <rect x="320" y="265" width="121" height="34"
         rx="17" fill="rgba(255,255,255,0.05)"
         stroke="rgba(255,255,255,0.14)"/>
-  <text x="367.0" y="297" text-anchor="middle"
-        font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#f5f7fa">front-end</text>
+  <text x="381.0" y="287" text-anchor="middle"
+        font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#f5f7fa">Full Stack</text>
 </g>
 
-<g class="rise" style="animation-delay:0.5700000000000001s">
-  <rect x="436" y="275" width="113" height="34"
+<g class="rise" style="animation-delay:0.42s">
+  <rect x="454" y="265" width="226" height="34"
         rx="17" fill="rgba(255,255,255,0.05)"
         stroke="rgba(255,255,255,0.14)"/>
-  <text x="492.0" y="297" text-anchor="middle"
-        font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#f5f7fa">ux design</text>
-</g>
-
-<g class="rise" style="animation-delay:0.69s">
-  <rect x="560" y="275" width="129" height="34"
-        rx="17" fill="rgba(255,255,255,0.05)"
-        stroke="rgba(255,255,255,0.14)"/>
-  <text x="625.0" y="297" text-anchor="middle"
-        font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#f5f7fa">dev content</text>
+  <text x="566.5" y="287" text-anchor="middle"
+        font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#f5f7fa">Criador de conteúdo dev</text>
 </g>
   <rect width="1000" height="400" rx="22" fill="url(#vignette)"/>
 </g>
